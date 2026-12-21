@@ -9,7 +9,7 @@
 	},
 	"textures": {
 		"ginghamred": "C:/Games/Vintagestory/Mods/decorbazaar/assets/decor/textures/block/bazaar/fabric/ginghamred",
-		"basket": "item/bag/basket/basket"
+		"basket": "game:item/bag/basket/reed"
 	},
 	"elements": [
 		{

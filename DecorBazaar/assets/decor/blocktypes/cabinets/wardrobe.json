@@ -2,7 +2,17 @@
     "code": "wardrobe",
     "entityClass": "GenericContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "Container"}, {name: "UnstableFalling"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "Container"}, {"name": "UnstableFalling"},
+        {
+			"name": "Multiblock",
+			"propertiesByType": {
+				"*-north": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-east": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-south": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-west": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } }
+			}
+		}
+    ],
     "variantgroups": [
         {
             "code": "wood",
@@ -27,18 +37,18 @@
             "loadFromProperties": "abstract/horizontalorientation"
         }
     ],
-	attributes: {
+	"attributes": {
 		"inventoryClassName": "Cabinet",
-"handbook": { groupBy: ["wardrobe-*"] },
+"handbook": { "groupBy": ["wardrobe-*"] },
 		"quantitySlots": 24,
 		"dialogTitleLangCode": "Closet Storage"
 	},
-shapeByType: {
+"shapeByType": {
 
-         "*-north": { base: "block/cabinets/wardrobe", rotateY: 0 },
-         "*-east": { base: "block/cabinets/wardrobe", rotateY: 270 },
-         "*-south": { base: "block/cabinets/wardrobe", rotateY: 180 },
-         "*-west": { base: "block/cabinets/wardrobe", rotateY: 90 }
+         "*-north": { "base": "block/cabinets/wardrobe", "rotateY": 0 },
+         "*-east": { "base": "block/cabinets/wardrobe", "rotateY": 270 },
+         "*-south": { "base": "block/cabinets/wardrobe", "rotateY": 180 },
+         "*-west": { "base": "block/cabinets/wardrobe", "rotateY": 90 }
      },
     "blockmaterial": "Wood",
   "lightAbsorption": 0,
@@ -61,7 +71,7 @@ shapeByType: {
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	guiTransform: {
-		rotation: { x: -22.6, y: 147, z: 0 }
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 147, "z": 0 }
 	}
 }

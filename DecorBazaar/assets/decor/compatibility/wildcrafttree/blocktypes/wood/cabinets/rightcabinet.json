@@ -1,7 +1,7 @@
 {
     "attributes": {
         "dialogTitleLangCode": "Cabinet Storage",
-		"handbook": { groupBy: ["rightcabinet-*"] },
+		"handbook": { "groupBy": ["rightcabinet-*"] },
         "inventoryClassName": "Cabinet",
         "pieFormingSurface": true,
         "quantitySlots": "8"
@@ -44,12 +44,12 @@
     "lightAbsorption": 0,
     "materialDensity": 400,
     "resistance": 3.5,
-shapeByType: {
+"shapeByType": {
 
-         "*-north": { base: "decor:block/cabinets/rightcabinet", rotateY: 0 },
-         "*-east": { base: "decor:block/cabinets/rightcabinet", rotateY: 270 },
-         "*-south": { base: "decor:block/cabinets/rightcabinet", rotateY: 180 },
-         "*-west": { base: "decor:block/cabinets/rightcabinet", rotateY: 90 }
+         "*-north": { "base": "decor:block/cabinets/rightcabinet", "rotateY": 0 },
+         "*-east": { "base": "decor:block/cabinets/rightcabinet", "rotateY": 270 },
+         "*-south": { "base": "decor:block/cabinets/rightcabinet", "rotateY": 180 },
+         "*-west": { "base": "decor:block/cabinets/rightcabinet", "rotateY": 90 }
      },
     "sideopaque": {
         "all": "false",

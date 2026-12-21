@@ -33,13 +33,13 @@
 		"pine": { "base": "game:block/wood/bark/pine" }
 	},
     "resistance": 3.5,
-    "selectionBox": { x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.625, z2: 1 },
+    "selectionBox": { "x1": 0, "y1": 0, "z1": 0, "x2": 1, "y2": 0.625, "z2": 1 },
     "materialDensity": 400,
     "sounds": {
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	guiTransform: {
-		rotation: { x: -22.6, y: 143, z: 0 }
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 143, "z": 0 }
 	}
 }

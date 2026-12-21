@@ -1,7 +1,7 @@
 [
 	{
-		ingredientPattern: "L,I,G",
-	   	ingredients: {
+		"ingredientPattern": "L,I,G",
+	   	"ingredients": {
 		"L": { "allowedVariants": [
 	"bearnut", 
 	"beech", 
@@ -36,12 +36,12 @@
 "satinash",
 	"ohia"
 		],
-		type: "item", name: "wood", code: "wildcrafttree:plank-*", quantity: 5 },
-	   	"I": { type: "item", code: "game:nugget-*", quantity: 1 },
-	   	"G": { type: "block", code: "game:glass-plain", quantity: 1 },
+		"type": "item", "name": "wood", "code": "wildcrafttree:plank-*", "quantity": 5 },
+	   	"I": { "type": "item", "code": "game:nugget-*", "quantity": 1 },
+	   	"G": { "type": "block", "code": "game:glass-plain", "quantity": 1 }
 	   	},
-	   	width: 3,
-	   	height: 1,
-	   	output: { type: "block", code: "decor:fancyuppercabinet-{wood}-normal-north", quantity: 2 }
+	   	"width": 3,
+	   	"height": 1,
+	   	"output": { "type": "block", "code": "decor:fancyuppercabinet-{wood}-normal-north", "quantity": 2 }
 	}
 ]

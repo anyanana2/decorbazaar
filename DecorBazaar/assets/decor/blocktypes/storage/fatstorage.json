@@ -33,10 +33,10 @@
         "walk": "game:walk/stone"
     },
 
-	selectionBox: { x1: 0.125, y1: 0, z1: 0.125, x2: 0.8125, y2: 0.5, z2: 0.875 },
-	collisionBox: { x1: 0.125, y1: 0, z1: 0.125, x2: 0.8125, y2: 0.5, z2: 0.875 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 147, z: 0 }
-	},
+	"selectionBox": { "x1": 0.125, "y1": 0, "z1": 0.125, "x2": 0.8125, "y2": 0.5, "z2": 0.875 },
+	"collisionBox": { "x1": 0.125, "y1": 0, "z1": 0.125, "x2": 0.8125, "y2": 0.5, "z2": 0.875 },
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 147, "z": 0 }
+	}
 }
 

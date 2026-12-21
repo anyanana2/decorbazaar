@@ -22,23 +22,23 @@
     },
     "drawtype": "json",
 	"textures": {
-		"1": { base: "game:block/glass/quartz" },
-		"0": { base: "game:block/metal/ingot/brass" },
-		"blacktrumpet": { base: "game:block/plant/mushroom/blacktrumpet/blacktrumpet" },
-		"stipe": { base: "game:block/plant/mushroom/fieldmushroom/stipe" },
-		"gills": { base: "game:block/plant/mushroom/gills" },
-		"livermushroom": { base: "game:block/plant/mushroom/livermushroom/livermushroom" },
-		"pores": { base: "game:block/plant/mushroom/pores" },
-		"violetwebcap": { base: "game:block/plant/mushroom/violetwebcap/violetwebcap" },
-		"witchhat": { base: "game:block/plant/mushroom/witchhat/witchhat" }
+		"1": { "base": "game:block/glass/quartz" },
+		"0": { "base": "game:block/metal/ingot/brass" },
+		"blacktrumpet": { "base": "game:block/plant/mushroom/blacktrumpet/blacktrumpet" },
+		"stipe": { "base": "game:block/plant/mushroom/fieldmushroom/stipe" },
+		"gills": { "base": "game:block/plant/mushroom/gills" },
+		"livermushroom": { "base": "game:block/plant/mushroom/livermushroom/livermushroom" },
+		"pores": { "base": "game:block/plant/mushroom/pores" },
+		"violetwebcap": { "base": "game:block/plant/mushroom/violetwebcap/violetwebcap" },
+		"witchhat": { "base": "game:block/plant/mushroom/witchhat/witchhat" }
 	},
     "resistance": 3.5,
     "sounds": {
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	selectionBox: { x1: 0.125, y1: 0, z1: 0.125, x2: 0.875, y2: 0.9375, z2: 0.875 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 144, z: 0 }
+	"selectionBox": { "x1": 0.125, "y1": 0, "z1": 0.125, "x2": 0.875, "y2": 0.9375, "z2": 0.875 },
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 144, "z": 0 }
 	}
 }

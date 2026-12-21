@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "VintageStory Client",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "D:\\VintageStory\\Vintagestory.exe",
+      "args": [
+        "--tracelog",
+        "--addModPath",
+        "${workspaceFolder}\\DecorBazaar\\bin\\Debug\\Mods",
+        "-oTestWorld",
+        "-pcreativebuilding"
+      ],
+      "cwd": "D:\\VintageStory",
+      "env": {
+        "VINTAGE_STORY": "D:\\VintageStory"
+      },
+      "preLaunchTask": "build DecorBazaar",
+      "stopAtEntry": false
+    },
+    {
+      "name": "VintageStory Server",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "D:\\VintageStory\\VintagestoryServer.exe",
+      "args": [
+        "--tracelog",
+        "--addModPath",
+        "${workspaceFolder}\\DecorBazaar\\bin\\Debug\\Mods"
+      ],
+      "cwd": "D:\\VintageStory",
+      "env": {
+        "VINTAGE_STORY": "D:\\VintageStory"
+      },
+      "preLaunchTask": "build DecorBazaar",
+      "stopAtEntry": false
+    }
+  ]
+}

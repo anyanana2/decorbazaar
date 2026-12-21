@@ -1,7 +1,7 @@
 {
     "code": "herbrack",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [ {name: "HorizontalAttachable", properties: {  dropBlockFace: "east" }}],
+    "behaviors": [ {"name": "HorizontalAttachable", "properties": {  "dropBlockFace": "east" }}],
     "variantgroups": [
         {
             "code": "side",
@@ -32,22 +32,22 @@
         "walk": "game:walk/stone"
     },
     "collisionBox": { 
-			x1: 0.0626, y1: 0.8125, z1: 0.3125, x2: 0.9375, y2: 1, z2: 0.5625,
-			rotateYByType: {
+			"x1": 0.0626, "y1": 0.8125, "z1": 0.3125, "x2": 0.9375, "y2": 1, "z2": 0.5625,
+			"rotateYByType": {
 			"*-east": 270,
 			"*-west": 90,
 			"*-south": 180
 			}
 },
     "selectionBox": { 
-			x1: 0.0626, y1: 0.8125, z1: 0.3125, x2: 0.9375, y2: 1, z2: 0.5625,
-			rotateYByType: {
+			"x1": 0.0626, "y1": 0.8125, "z1": 0.3125, "x2": 0.9375, "y2": 1, "z2": 0.5625,
+			"rotateYByType": {
 			"*-east": 270,
 			"*-west": 90,
 			"*-south": 180
 			}
 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 147, z: 0 }
-	},
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 147, "z": 0 }
+	}
 }

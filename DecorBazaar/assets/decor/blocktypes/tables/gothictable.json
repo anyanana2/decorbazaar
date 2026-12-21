@@ -1,7 +1,7 @@
 {
     "code": "gothictable",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "UnstableFalling"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "UnstableFalling"}],
     "attributes": {
 		"pieFormingSurface": true
      },

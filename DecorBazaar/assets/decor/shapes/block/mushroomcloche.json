@@ -10,15 +10,15 @@
 		"1": [32,32]
 	},
 	"textures": {
-		"1": "block/glass/quartz",
-		"0": "block/metal/ingot/brass",
-		"blacktrumpet": "block/plant/mushroom/blacktrumpet/blacktrumpet",
-		"stipe": "block/plant/mushroom/fieldmushroom/stipe",
-		"gills": "block/plant/mushroom/gills",
-		"livermushroom": "block/plant/mushroom/livermushroom/livermushroom",
+		"1": "game:block/glass/quartz",
+		"0": "game:block/metal/ingot/brass",
+		"blacktrumpet": "game:block/plant/mushroom/blacktrumpet",
+		"stipe": "game:block/plant/mushroom/fieldmushroom/stipe",
+		"gills": "game:block/plant/mushroom/gills",
+		"livermushroom": "game:block/plant/mushroom/livermushroom",
 		"pores": "block/plant/mushroom/pores",
-		"violetwebcap": "block/plant/mushroom/violetwebcap/violetwebcap",
-		"witchhat": "block/plant/mushroom/witchhat/witchhat"
+		"violetwebcap": "game:block/plant/mushroom/violetwebcap",
+		"witchhat": "game:block/plant/mushroom/witchhat"
 	},
 	"elements": [
 		{

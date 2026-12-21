@@ -1,13 +1,13 @@
 {
     "attributes": {
         "dialogTitleLangCode": "Cabinet Storage",
-		"handbook": { groupBy: ["fancyuppercornercabinet-*"] },
+		"handbook": { "groupBy": ["fancyuppercornercabinet-*"] },
         "inventoryClassName": "Cabinet",
         "quantitySlots": "8"
     },
     "behaviors": [
         {
-            "name": "HorizontalAttachable", properties: {dropBlockFace: "east"}
+            "name": "HorizontalAttachable", "properties": {"dropBlockFace": "east"}
         },
         {
             "name": "Container"
@@ -40,12 +40,12 @@
     "lightAbsorption": 0,
     "materialDensity": 400,
     "resistance": 3.5,
-shapeByType: {
+"shapeByType": {
 
-         "*-north": { base: "decor:block/cabinets/fancyuppercornercabinet", rotateY: 0 },
-         "*-east": { base: "decor:block/cabinets/fancyuppercornercabinet", rotateY: 270 },
-         "*-south": { base: "decor:block/cabinets/fancyuppercornercabinet", rotateY: 180 },
-         "*-west": { base: "decor:block/cabinets/fancyuppercornercabinet", rotateY: 90 }
+         "*-north": { "base": "decor:block/cabinets/fancyuppercornercabinet", "rotateY": 0 },
+         "*-east": { "base": "decor:block/cabinets/fancyuppercornercabinet", "rotateY": 270 },
+         "*-south": { "base": "decor:block/cabinets/fancyuppercornercabinet", "rotateY": 180 },
+         "*-west": { "base": "decor:block/cabinets/fancyuppercornercabinet", "rotateY": 90 }
      },
     "sideopaque": {
         "all": "false",

@@ -1,204 +1,8 @@
 {
   "game:tabname-decorbazaar": "Decor Bazaar",
   "game:decorbazaar-quickstart-title": "Decor Bazaar",
-  "game:decorbazaar-quickstart-text": "Thank you for using my mod! This mod adds decorative items to the game. If anyone would love to help develop the mod, please contact me on discord @anyanana. Thank you to @EightTonnesOfCrab on discord for the bath functionality and thank you @Feidry for the stove/firepit functionality! Thank you to RikeiR for translating to Japanese! Enjoy!
+  "game:decorbazaar-quickstart-text": "Thank you for using my mod! This mod adds decorative items to the game. If anyone would love to help develop the mod, please contact me on discord @anyanana. Thank you to @EightTonnesOfCrab on discord for the bath functionality and thank you @Feidry for the stove/firepit functionality! Thank you to RikeiR for translating to Japanese! Enjoy!\n\nNew blocks with 1.1.6: new metal sconces, new wood sconces, single bald cypress sink is now liberated and has all wood types and stone types to match basic wood kitchen set and stone kitchen set. Single sinks can hold water like double sinks. I have also liberated the cottage core table and stool, improving the models and allowing for all types of wood variants. The cottage core tables now have a double table (with candles) and a single version (with no candles). The cottage core stool now has the original version + a stool with a back. \n\nList of Items:\n\nOvens:\nThese function as ovens, naturally. There are 7 types, 3 free-standing, 3 table top, and one meant to be put in the wall.\n\nTo place the free standing ovens, you MUST place a temporary block where you would like to put the oven first. It can be a dirt block. Then you will place the free-standing oven on top of the temporary block, and then destroy the temporary block. Viola! An oven with fancy stuff underneath.\n\n<a href=\"handbooksearch://iron oven\">Iron Oven</a> is build to be placed in a wall.\n<a href=\"handbooksearch://stone oven\">Stone Oven</a> is a free-standing oven (see note above!).\n<a href=\"handbooksearch://oven with glass\">Oven with Glass</a> is a free-standing oven (see note above!).\n<a href=\"handbooksearch://fancy oven with glass\">Fancy Oven with Glass</a> is a free-standing oven (see note above!).\n<a href=\"handbooksearch://table stone oven\">Table Stone Oven</a>\n<a href=\"handbooksearch://table oven with glass\">Table Oven with Glass</a>\n<a href=\"handbooksearch://fancy table oven with glass\">Fancy Table Oven with Glass</a>\n\n\nStoves: These stoves now function as firepits! Thanks @Feidry! \n<a href=\"handbooksearch://stone stove\">Stone Stove</a>\n<a href=\"handbooksearch://cast iron stove\">Cast Iron Stove</a>\n<a href=\"handbooksearch://cast iron stove with firewood\">Cast Iron Stove with Firewood</a>\n<a href=\"handbooksearch://cast iron stove v2\">Cast Iron Stove V2</a>\n<a href=\"handbooksearch://cast iron fireplace\">Cast Iron Fireplace</a>\n\n\nBathroom Decor:\n<a href=\"handbooksearch://Victorian Toilet\">Victorian Toilet</a>\n<a href=\"handbooksearch://Victorian Sink\">Victorian Sink</a>\n<a href=\"handbooksearch://Claw Foot Tub\">Claw Foot Tub</a> allows for 100 buckets of water to fill up. \n<a href=\"handbooksearch://Washing Tub\">Washing Tub</a>\n<a href=\"handbooksearch://Linen Basket\">Linen Basket</a>\n<a href=\"handbooksearch://Clothes Line\">Clothes Line</a>\n<a href=\"handbooksearch://towel rack\">Towel Rack</a>\n\n\nCarpets:\n<a href=\"handbooksearch://Carpet\">Carpets</a> come in blue, dark black, gingham red, green, neutral, red, white, white dotted, yellow flower, dark fancy, and dark floral. \n\n\nBeds:\nAll beds are functional :)\n<a href=\"handbooksearch://Brass Bed\">Brass Bed</a>\n<a href=\"handbooksearch://Coffin Bed\">Coffin Bed</a>\n<a href=\"handbooksearch://Flower Bed\">Flower Bed</a>\n<a href=\"handbooksearch://Purple Bed\">Purple Bed</a>\n\n\nTables:\n<a href=\"handbooksearch://Side Table\">Side Tables</a> right click to change variant.\n<a href=\"handbooksearch://Brass Table\">Brass Table</a>\n<a href=\"handbooksearch://coffee table\">Coffee Table</a> :right click to change variant.\n<a href=\"handbooksearch://Cottage Core Table\">Cottage Core Tables</a> have all wood variants and have a single and double version\n<a href=\"handbooksearch://Gothic Table\">Gothic Table</a>\n\nStorage: some have food storage times.\n<a href=\"handbooksearch://Meat Storage\">Meat Storage</a>. Model and textures by BORGAR on Discord. Thank you! Has spoilage rate.\n<a href=\"handbooksearch://Linen Storage\">Linen Storage</a>\n<a href=\"handbooksearch://Bone Storage\">Bone Storage</a>\n<a href=\"handbooksearch://Fat Storage\">Fat Storage</a>\n<a href=\"handbooksearch://Honey Storage\">Honey Storage</a>\n<a href=\"handbooksearch://Sewing Shelf\">Sewing Shelf</a>\n<a href=\"handbooksearch://Twine Storage\">Twine Storage</a>\n<a href=\"handbooksearch://Wall Veggie Storage\">Wall Veggie Storage</a> has spoilage rate. \n<a href=\"handbooksearch://Vegetable Storage\">Veggie Storage</a> has spoilage rate.\n<a href=\"handbooksearch://Bread Box\">Bread Box</a> has spoilage rate.\n<a href=\"handbooksearch://compost bin\">Compost Bin</a> will accelerate rot depending on outside temp.\n<a href=\"handbooksearch://Wardrobe\">Wardrobe</a> \n\nClutter:\n<a href=\"handbooksearch://Cooking Clutter\">Cooking Clutter</a>\n<a href=\"handbooksearch://Forraging Clutter\">Forraging Clutter</a>\n<a href=\"handbooksearch://Kitchen Clutter\">Kitchen Clutter</a>\n<a href=\"handbooksearch://Bathroom Clutter\">Bathroom Clutter</a>\n\nKitchen:\nAll of the cabinet variants now have inner or corner types for those of you who want L shaped kitchens!\n\n<a href=\"handbooksearch://Left Cabinet\">Left Cabinet</a> has storage slots.\n<a href=\"handbooksearch://Right Cabinet\">Right Cabinet</a> has storage slots.\n<a href=\"handbooksearch://Left Upper Cabinet\">Left Upper Cabinet</a> has storage slots.\n<a href=\"handbooksearch://Right Upper Cabinet\">Right Upper Cabinet</a> has storage slots.\n<a href=\"handbooksearch://Open Cabinet\">Open Cabinet</a>\n\nSinks: \nAll sinks are able to contain water! To do this, you must place the water block (creative), or empty a bucket onto the block you want to place the sink/water source. The, you place the sink on top of where the water is flowing. If done correctly, it should stop overflowing and be completely contained within the sink. Infinite water!\n\n<a href=\"handbooksearch://single stone Sink\">Single Stone Sinks</a> are designed to match the stone kitchen set.\n<a href=\"handbooksearch://single wood Sink\">Wood Sinks</a> are designed to match the basic wood kitchen set.\n<a href=\"handbooksearch://double wood Sink\">Wood Sink</a> the left side of the sink is what contains the water.\n<a href=\"handbooksearch://double stone Sink\">Double Stone Sink</a> the left side of the sink is what contains the water.\n\n\n<a href=\"handbooksearch://Stone Cabinet\">Stone Cabinet & Island</a> has storage slots.\n<a href=\"handbooksearch://Stone Drawer\">Stone Drawer & Island</a> has storage slots.\n<a href=\"handbooksearch://Stone Upper Cabinet\">Stone Upper Cabinet</a> has storage slots.\n<a href=\"handbooksearch://Stone Shelf\">Stone Shelf</a> has storage slots.\n\n<a href=\"handbooksearch://Fancy Cabinet\">Fancy Cabinet & Island</a> has storage slots.\n<a href=\"handbooksearch://Fancy Upper Cabinet\">Fancy Upper Cabinet</a> has storage slots.\n\nKitchen Decor:\n<a href=\"handbooksearch://Ceramic Yellow Pot\">Ceramic Yellow Pot</a>\n<a href=\"handbooksearch://Jug\">Jug</a>\n<a href=\"handbooksearch://Glass Tray\">Glass Tray</a>\n<a href=\"handbooksearch://Table Setting\">Table Setting</a> :right click to change variant.\n<a href=\"handbooksearch://Deco Shelf\">Deco Shelf</a>\n<a href=\"handbooksearch://Dish Rack\">Dish Rack</a>\n<a href=\"handbooksearch://Pots and Pans\">Pots and Pans</a>\n<a href=\"handbooksearch://Mug Rack\">Mug Rack</a>\n<a href=\"handbooksearch://Bread Basket\">Bread Basket</a>\n<a href=\"handbooksearch://Tea Set\">Tea Sets</a>\n<a href=\"handbooksearch://Spice Rack\">Spice Rack</a> has storage.\n<a href=\"handbooksearch://Kitchen Shelf\">Kitchen Shelf</a>\n<a href=\"handbooksearch://Herb Rack\">Herb Rack</a>\n\n\nLamps:\nAll Lamps are functional. Candelabras now have aged variant as well as most metal variants. \n<a href=\"handbooksearch://metal lamp\">Metal Lamps</a> Right click to change type.\n<a href=\"handbooksearch://Metal Sconce\">Metal Sconces</a> \n<a href=\"handbooksearch://Wood Sconce\">Wood Sconces</a>\n<a href=\"handbooksearch://Goth Lamp\">Goth Lamp</a> \n<a href=\"handbooksearch://Tall Candelabra\">Tall Candelabra</a> \n<a href=\"handbooksearch://Table Candelabra\">Table Candelabra</a> \n\n\nSeating:\n<a href=\"handbooksearch://Cottage Core Stool\">Cottage Core Stool</a>\n<a href=\"handbooksearch://Cottage Core chair\">Cottage Core Chair</a>\n<a href=\"handbooksearch://fabric chair\">Fabric Chair</a>\n<a href=\"handbooksearch://Stool\">Wood Stool</a>\n<a href=\"handbooksearch://Sofa\">Sofas</a> \n<a href=\"handbooksearch://victorian lounge chair\">Victorian Lounge Chair</a>\n<a href=\"handbooksearch://gothic love seat\">Gothic Love Seat</a>\n<a href=\"handbooksearch://fancy gothic chair\">Fancy Gothic Chair</a>\n<a href=\"handbooksearch://goth foot rest\">Gothic Foot Rest</a>\n\n\nGarden Decor:\n<a href=\"handbooksearch://garden sign\">Garden Signs</a>\n<a href=\"handbooksearch://bees sign\">Bee Sign</a>\n<a href=\"handbooksearch://Potting Bench\">Potting Bench</a> has storage slots for seeds.\n<a href=\"handbooksearch://Seed Storage\">Seed Storage</a> has storage slots for seeds.\n<a href=\"handbooksearch://terra cotta\">Terra Cotta Flower Pots</a> are functional!\n<a href=\"handbooksearch://blue flower pot\">Blue Flower Pot</a> is functional!\n<a href=\"handbooksearch://purple and gold flower pot\">Purple Flower Pot</a> is functional!\n\n\nCurtains:\n<a href=\"handbooksearch://curtain\">Curtains</a> work where you right click to change whether you want the top (with the rod), middle, or bottom variant to be expressed for each block. There are currently a plain type and a fancy type. The color variants are: black, blue, brown, gray, green, orange, pink, plain, purple, red, white, and yellow. \n\nMail Boxes: <a href=\"handbooksearch://mail box\">Mail Boxes</a> are just decorative. \n\nRandom Stuff:\n<a href=\"handbooksearch://Butter Churn\">Butter Churn</a>\n<a href=\"handbooksearch://wooden shelf\">Wooden Shelf</a> : right click to change variant.\n<a href=\"handbooksearch://Witchy Items\">Witchy Items</a>\n<a href=\"handbooksearch://cartographer map\">Cartographer Map</a>\n<a href=\"handbooksearch://Brass Mirror\">Brass Mirror</a>\n<a href=\"handbooksearch://Brass Candle Shelf\">Brass Candle Shelf</a>\n<a href=\"handbooksearch://Mushroom Cloche\">Brass Mushroom Cloche</a>\n<a href=\"handbooksearch://Pile of Letters\">Pile of Letters</a>\n<a href=\"handbooksearch://grave\">Graves</a> : right click to change variant. \n\n\nTile Blocks:\n<a href=\"handbooksearch://beige tile\">Beige Tile</a>\n<a href=\"handbooksearch://gray tile\">Gray Tile</a>\n<a href=\"handbooksearch://anthro tile\">Anthro Tile</a>\n<a href=\"handbooksearch://purple tile\">Aged Purple Tile</a>\n<a href=\"handbooksearch://mossy pink tile\">Mossy Pink Tile</a>\n<a href=\"handbooksearch://gold square tile\">Gold Square Tile</a>\n<a href=\"handbooksearch://gold meteor tile\">Gold Meteor Tile</a>\n\n\nPaintings available at Luxury, Furniture, and Artisan Traders!\n<a href=\"handbooksearch://Fields of Grain\">Fields of Grain</a>\n<a href=\"handbooksearch://House on the Hill\">House on the Hill</a>\n<a href=\"handbooksearch://Lone Grave\">Lone Grave</a>\n<a href=\"handbooksearch://White Flower\">White Flower</a>\n\n\nWallpapers available at Luxury, Furniture, and Artisan Traders!\n<a href=\"handbooksearch://Fish Wallpaper\">Fish Wallpaper</a>\n<a href=\"handbooksearch://Midnight Wallpaper\">Midnight Wallpaper</a>\n<a href=\"handbooksearch://Green Pannels Wallpaper\">Green Pannels Wallpaper</a>\n<a href=\"handbooksearch://Mushroom Wallpaper\">Mushroom Wallpaper</a>\n<a href=\"handbooksearch://Beatle Wallpaper\">Beatle Wallpaper</a>\n<a href=\"handbooksearch://Dark Floral Wallpaper\">Dark Floral Wallpaper</a>\n<a href=\"handbooksearch://Bat Wallpaper\">Bat Wallpaper</a>\n\n\n",
 
-New blocks with 1.1.6: new metal sconces, new wood sconces, single bald cypress sink is now liberated and has all wood types and stone types to match basic wood kitchen set and stone kitchen set. Single sinks can hold water like double sinks. I have also liberated the cottage core table and stool, improving the models and allowing for all types of wood variants. The cottage core tables now have a double table (with candles) and a single version (with no candles). The cottage core stool now has the original version + a stool with a back. 
-
-List of Items:
-
-Ovens:
-These function as ovens, naturally. There are 7 types, 3 free-standing, 3 table top, and one meant to be put in the wall.
-
-To place the free standing ovens, you MUST place a temporary block where you would like to put the oven first. It can be a dirt block. Then you will place the free-standing oven on top of the temporary block, and then destroy the temporary block. Viola! An oven with fancy stuff underneath.
-
-<a href=\"handbooksearch://iron oven\">Iron Oven</a> is build to be placed in a wall.
-<a href=\"handbooksearch://stone oven\">Stone Oven</a> is a free-standing oven (see note above!).
-<a href=\"handbooksearch://oven with glass\">Oven with Glass</a> is a free-standing oven (see note above!).
-<a href=\"handbooksearch://fancy oven with glass\">Fancy Oven with Glass</a> is a free-standing oven (see note above!).
-<a href=\"handbooksearch://table stone oven\">Table Stone Oven</a>
-<a href=\"handbooksearch://table oven with glass\">Table Oven with Glass</a>
-<a href=\"handbooksearch://fancy table oven with glass\">Fancy Table Oven with Glass</a>
-
-
-Stoves: These stoves now function as firepits! Thanks @Feidry! 
-<a href=\"handbooksearch://stone stove\">Stone Stove</a>
-<a href=\"handbooksearch://cast iron stove\">Cast Iron Stove</a>
-<a href=\"handbooksearch://cast iron stove with firewood\">Cast Iron Stove with Firewood</a>
-<a href=\"handbooksearch://cast iron stove v2\">Cast Iron Stove V2</a>
-<a href=\"handbooksearch://cast iron fireplace\">Cast Iron Fireplace</a>
-
-
-Bathroom Decor:
-<a href=\"handbooksearch://Victorian Toilet\">Victorian Toilet</a>
-<a href=\"handbooksearch://Victorian Sink\">Victorian Sink</a>
-<a href=\"handbooksearch://Claw Foot Tub\">Claw Foot Tub</a> allows for 100 buckets of water to fill up. 
-<a href=\"handbooksearch://Washing Tub\">Washing Tub</a>
-<a href=\"handbooksearch://Linen Basket\">Linen Basket</a>
-<a href=\"handbooksearch://Clothes Line\">Clothes Line</a>
-<a href=\"handbooksearch://towel rack\">Towel Rack</a>
-
-
-Carpets:
-<a href=\"handbooksearch://Carpet\">Carpets</a> come in blue, dark black, gingham red, green, neutral, red, white, white dotted, yellow flower, dark fancy, and dark floral. 
-
-
-Beds:
-All beds are functional :)
-<a href=\"handbooksearch://Brass Bed\">Brass Bed</a>
-<a href=\"handbooksearch://Coffin Bed\">Coffin Bed</a>
-<a href=\"handbooksearch://Flower Bed\">Flower Bed</a>
-<a href=\"handbooksearch://Purple Bed\">Purple Bed</a>
-
-
-Tables:
-<a href=\"handbooksearch://Side Table\">Side Tables</a> right click to change variant.
-<a href=\"handbooksearch://Brass Table\">Brass Table</a>
-<a href=\"handbooksearch://coffee table\">Coffee Table</a> :right click to change variant.
-<a href=\"handbooksearch://Cottage Core Table\">Cottage Core Tables</a> have all wood variants and have a single and double version
-<a href=\"handbooksearch://Gothic Table\">Gothic Table</a>
-
-Storage: some have food storage times.
-<a href=\"handbooksearch://Meat Storage\">Meat Storage</a>. Model and textures by BORGAR on Discord. Thank you! Has spoilage rate.
-<a href=\"handbooksearch://Linen Storage\">Linen Storage</a>
-<a href=\"handbooksearch://Bone Storage\">Bone Storage</a>
-<a href=\"handbooksearch://Fat Storage\">Fat Storage</a>
-<a href=\"handbooksearch://Honey Storage\">Honey Storage</a>
-<a href=\"handbooksearch://Sewing Shelf\">Sewing Shelf</a>
-<a href=\"handbooksearch://Twine Storage\">Twine Storage</a>
-<a href=\"handbooksearch://Wall Veggie Storage\">Wall Veggie Storage</a> has spoilage rate. 
-<a href=\"handbooksearch://Vegetable Storage\">Veggie Storage</a> has spoilage rate.
-<a href=\"handbooksearch://Bread Box\">Bread Box</a> has spoilage rate.
-<a href=\"handbooksearch://compost bin\">Compost Bin</a> will accelerate rot depending on outside temp.
-<a href=\"handbooksearch://Wardrobe\">Wardrobe</a> 
-
-Clutter:
-<a href=\"handbooksearch://Cooking Clutter\">Cooking Clutter</a>
-<a href=\"handbooksearch://Forraging Clutter\">Forraging Clutter</a>
-<a href=\"handbooksearch://Kitchen Clutter\">Kitchen Clutter</a>
-<a href=\"handbooksearch://Bathroom Clutter\">Bathroom Clutter</a>
-
-Kitchen:
-All of the cabinet variants now have inner or corner types for those of you who want L shaped kitchens!
-
-<a href=\"handbooksearch://Left Cabinet\">Left Cabinet</a> has storage slots.
-<a href=\"handbooksearch://Right Cabinet\">Right Cabinet</a> has storage slots.
-<a href=\"handbooksearch://Left Upper Cabinet\">Left Upper Cabinet</a> has storage slots.
-<a href=\"handbooksearch://Right Upper Cabinet\">Right Upper Cabinet</a> has storage slots.
-<a href=\"handbooksearch://Open Cabinet\">Open Cabinet</a>
-
-Sinks: 
-All sinks are able to contain water! To do this, you must place the water block (creative), or empty a bucket onto the block you want to place the sink/water source. The, you place the sink on top of where the water is flowing. If done correctly, it should stop overflowing and be completely contained within the sink. Infinite water!
-
-<a href=\"handbooksearch://single stone Sink\">Single Stone Sinks</a> are designed to match the stone kitchen set.
-<a href=\"handbooksearch://single wood Sink\">Wood Sinks</a> are designed to match the basic wood kitchen set.
-<a href=\"handbooksearch://double wood Sink\">Wood Sink</a> the left side of the sink is what contains the water.
-<a href=\"handbooksearch://double stone Sink\">Double Stone Sink</a> the left side of the sink is what contains the water.
-
-
-<a href=\"handbooksearch://Stone Cabinet\">Stone Cabinet & Island</a> has storage slots.
-<a href=\"handbooksearch://Stone Drawer\">Stone Drawer & Island</a> has storage slots.
-<a href=\"handbooksearch://Stone Upper Cabinet\">Stone Upper Cabinet</a> has storage slots.
-<a href=\"handbooksearch://Stone Shelf\">Stone Shelf</a> has storage slots.
-
-<a href=\"handbooksearch://Fancy Cabinet\">Fancy Cabinet & Island</a> has storage slots.
-<a href=\"handbooksearch://Fancy Upper Cabinet\">Fancy Upper Cabinet</a> has storage slots.
-
-Kitchen Decor:
-<a href=\"handbooksearch://Ceramic Yellow Pot\">Ceramic Yellow Pot</a>
-<a href=\"handbooksearch://Jug\">Jug</a>
-<a href=\"handbooksearch://Glass Tray\">Glass Tray</a>
-<a href=\"handbooksearch://Table Setting\">Table Setting</a> :right click to change variant.
-<a href=\"handbooksearch://Deco Shelf\">Deco Shelf</a>
-<a href=\"handbooksearch://Dish Rack\">Dish Rack</a>
-<a href=\"handbooksearch://Pots and Pans\">Pots and Pans</a>
-<a href=\"handbooksearch://Mug Rack\">Mug Rack</a>
-<a href=\"handbooksearch://Bread Basket\">Bread Basket</a>
-<a href=\"handbooksearch://Tea Set\">Tea Sets</a>
-<a href=\"handbooksearch://Spice Rack\">Spice Rack</a> has storage.
-<a href=\"handbooksearch://Kitchen Shelf\">Kitchen Shelf</a>
-<a href=\"handbooksearch://Herb Rack\">Herb Rack</a>
-
-
-Lamps:
-All Lamps are functional. Candelabras now have aged variant as well as most metal variants. 
-<a href=\"handbooksearch://metal lamp\">Metal Lamps</a> Right click to change type.
-<a href=\"handbooksearch://Metal Sconce\">Metal Sconces</a> 
-<a href=\"handbooksearch://Wood Sconce\">Wood Sconces</a>
-<a href=\"handbooksearch://Goth Lamp\">Goth Lamp</a> 
-<a href=\"handbooksearch://Tall Candelabra\">Tall Candelabra</a> 
-<a href=\"handbooksearch://Table Candelabra\">Table Candelabra</a> 
-
-
-Seating:
-<a href=\"handbooksearch://Cottage Core Stool\">Cottage Core Stool</a>
-<a href=\"handbooksearch://Cottage Core chair\">Cottage Core Chair</a>
-<a href=\"handbooksearch://fabric chair\">Fabric Chair</a>
-<a href=\"handbooksearch://Stool\">Wood Stool</a>
-<a href=\"handbooksearch://Sofa\">Sofas</a> 
-<a href=\"handbooksearch://victorian lounge chair\">Victorian Lounge Chair</a>
-<a href=\"handbooksearch://gothic love seat\">Gothic Love Seat</a>
-<a href=\"handbooksearch://fancy gothic chair\">Fancy Gothic Chair</a>
-<a href=\"handbooksearch://goth foot rest\">Gothic Foot Rest</a>
-
-
-Garden Decor:
-<a href=\"handbooksearch://garden sign\">Garden Signs</a>
-<a href=\"handbooksearch://bees sign\">Bee Sign</a>
-<a href=\"handbooksearch://Potting Bench\">Potting Bench</a> has storage slots for seeds.
-<a href=\"handbooksearch://Seed Storage\">Seed Storage</a> has storage slots for seeds.
-<a href=\"handbooksearch://terra cotta\">Terra Cotta Flower Pots</a> are functional!
-<a href=\"handbooksearch://blue flower pot\">Blue Flower Pot</a> is functional!
-<a href=\"handbooksearch://purple and gold flower pot\">Purple Flower Pot</a> is functional!
-
-
-Curtains:
-<a href=\"handbooksearch://curtain\">Curtains</a> work where you right click to change whether you want the top (with the rod), middle, or bottom variant to be expressed for each block. There are currently a plain type and a fancy type. The color variants are: black, blue, brown, gray, green, orange, pink, plain, purple, red, white, and yellow. 
-
-Mail Boxes: <a href=\"handbooksearch://mail box\">Mail Boxes</a> are just decorative. 
-
-Random Stuff:
-<a href=\"handbooksearch://Butter Churn\">Butter Churn</a>
-<a href=\"handbooksearch://wooden shelf\">Wooden Shelf</a> : right click to change variant.
-<a href=\"handbooksearch://Witchy Items\">Witchy Items</a>
-<a href=\"handbooksearch://cartographer map\">Cartographer Map</a>
-<a href=\"handbooksearch://Brass Mirror\">Brass Mirror</a>
-<a href=\"handbooksearch://Brass Candle Shelf\">Brass Candle Shelf</a>
-<a href=\"handbooksearch://Mushroom Cloche\">Brass Mushroom Cloche</a>
-<a href=\"handbooksearch://Pile of Letters\">Pile of Letters</a>
-<a href=\"handbooksearch://grave\">Graves</a> : right click to change variant. 
-
-
-Tile Blocks:
-<a href=\"handbooksearch://beige tile\">Beige Tile</a>
-<a href=\"handbooksearch://gray tile\">Gray Tile</a>
-<a href=\"handbooksearch://anthro tile\">Anthro Tile</a>
-<a href=\"handbooksearch://purple tile\">Aged Purple Tile</a>
-<a href=\"handbooksearch://mossy pink tile\">Mossy Pink Tile</a>
-<a href=\"handbooksearch://gold square tile\">Gold Square Tile</a>
-<a href=\"handbooksearch://gold meteor tile\">Gold Meteor Tile</a>
-
-
-Paintings available at Luxury, Furniture, and Artisan Traders!
-<a href=\"handbooksearch://Fields of Grain\">Fields of Grain</a>
-<a href=\"handbooksearch://House on the Hill\">House on the Hill</a>
-<a href=\"handbooksearch://Lone Grave\">Lone Grave</a>
-<a href=\"handbooksearch://White Flower\">White Flower</a>
-
-
-Wallpapers available at Luxury, Furniture, and Artisan Traders!
-<a href=\"handbooksearch://Fish Wallpaper\">Fish Wallpaper</a>
-<a href=\"handbooksearch://Midnight Wallpaper\">Midnight Wallpaper</a>
-<a href=\"handbooksearch://Green Pannels Wallpaper\">Green Pannels Wallpaper</a>
-<a href=\"handbooksearch://Mushroom Wallpaper\">Mushroom Wallpaper</a>
-<a href=\"handbooksearch://Beatle Wallpaper\">Beatle Wallpaper</a>
-<a href=\"handbooksearch://Dark Floral Wallpaper\">Dark Floral Wallpaper</a>
-<a href=\"handbooksearch://Bat Wallpaper\">Bat Wallpaper</a>
-
-
-",
-
-  // Creative Mode switching variants //
 
   "blockhelp-creative-switch": "Right click me!",
 
@@ -762,7 +566,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
 
   "block-butterchurn-*": "Butter Churn",
 
-// wood sink variants //
 
   "block-doublewoodsink-aged-bismuth-*": "Double Wood Sink (Aged Bismuth)",
   "block-doublewoodsink-acacia-bismuth-*": "Double Wood Sink (Acacia Bismuth)",
@@ -1458,7 +1261,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-doublewoodsink-redcedar-tinbronze-*": "Double Wood Sink (Red Cedar Tin Bronze)",
  "block-doublewoodsink-satinash-tinbronze-*": "Double Wood Sink (Satin Ash Tin Bronze)",
 
-// stone sink variants //
 
   "block-doublestonesink-andesite-bismuth-*": "Double Stone Sink (Andesite Bismuth)",
   "block-doublestonesink-basalt-bismuth-*": "Double Stone Sink (Basalt Bismuth)",
@@ -1682,8 +1484,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-doublestonesink-suevite-tinbronze-*": "Double Stone Sink (Suevite Tin Bronze)",
 
 
-// wooden shelf variants //
-
   "block-woodenshelf-aged-1-*": "Aged Wooden Shelf",
   "block-woodenshelf-aged-2-*": "Aged Wooden Shelf",
   "block-woodenshelf-acacia-1-*": "Acacia Wooden Shelf",
@@ -1783,8 +1583,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-woodenshelf-satinash-2-*": "Wooden Shelf Satin Ash",
 
 
-// wardrobe variants //
-
   "block-wardrobe-aged-*": "Wardrobe Aged",
   "block-wardrobe-acacia-*": "Wardrobe Acacia",
   "block-wardrobe-baldcypress-*": "Wardrobe Bald Cypress",
@@ -1836,8 +1634,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-wardrobe-redcedar-*": "Wardrobe Red Cedar",
  "block-wardrobe-satinash-*": "Wardrobe Satin Ash",
 
-
-// decoshelf variants //
 
 
   "block-decoshelf-aged-*": "Deco Shelf Aged",
@@ -1891,7 +1687,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-decoshelf-redcedar-*": "Deco Shelf Red Cedar",
  "block-decoshelf-satinash-*": "Deco Shelf Satin Ash",
 
-// spice rack variants //
 
   "block-spicerack-aged-*": "Spice Rack Aged",
   "block-spicerack-acacia-*": "Spice Rack Acacia",
@@ -1944,8 +1739,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-spicerack-redcedar-*": "Spice Rack Red Cedar",
  "block-spicerack-satinash-*": "Spice Rack Satin Ash",
 
-
-// side table variants //
 
   "block-sidetable-aged-1-*": "Aged Side Table",
   "block-sidetable-aged-2-*": "Aged Side Table",
@@ -2092,7 +1885,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-sidetable-satinash-2-*": "Side Table Satin Ash",
  "block-sidetable-satinash-3-*": "Side Table Satin Ash",
 
-// stool variants //
 
   "block-stool-aged-*": "Aged Stool",
   "block-stool-acacia-*": "Acacia Stool",
@@ -2145,7 +1937,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-stool-redcedar-*": "Stool Red Cedar",
  "block-stool-satinash-*": "Stool Satin Ash",
 
-// kitchen shelf variants //
 
   "block-kitchenshelf-aged-*": "Aged Kitchen Shelf",
   "block-kitchenshelf-acacia-*": "Acacia Kitchen Shelf",
@@ -2198,7 +1989,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-kitchenshelf-redcedar-*": "Kitchen Shelf Red Cedar",
  "block-kitchenshelf-satinash-*": "Kitchen Shelf Satin Ash",
 
-// mug rack variants //
   "block-mugrack-aged-*": "Aged Mug Rack",
   "block-mugrack-acacia-*": "Acacia Mug Rack",
   "block-mugrack-baldcypress-*": "Bald Cypress Mug Rack",
@@ -2251,8 +2041,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-mugrack-satinash-*": "Mug Rack Satin Ash",
 
 
-// fancy cabinet variants //
-
   "block-cabinetaged-cabinetfancy-*": "Aged Fancy Cabinet",
   "block-cabinetacacia-cabinetfancy-*": "Acacia Fancy Cabinet",
   "block-cabinetbaldcypress-cabinetfancy-*": "Bald Cypress Fancy Cabinet",
@@ -2304,8 +2092,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-cabinetredcedar-cabinetfancy-*": "Fancy Cabinet Red Cedar",
  "block-cabinetsatinash-cabinetfancy-*": "Fancy Cabinet Satin Ash",
 
-
-// coffee table variants //
 
   "block-coffeetable-aged-1-*": "Aged Coffee Table",
   "block-coffeetable-aged-2-*": "Aged Coffee Table",
@@ -2515,7 +2301,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-coffeetable-satinash-3-*": "Coffee Table Satin Ash",
  "block-coffeetable-satinash-4-*": "Coffee Table Satin Ash",
 
-// table setting variants //
 
   "block-tablesetting-1-*": "Table Setting",
   "block-tablesetting-2-*": "Table Setting",
@@ -2523,7 +2308,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-tablesetting-4-*": "Table Setting",
   "block-tablesetting-5-*": "Table Setting",
 
-// wood table variants //
 
   "block-woodtable-aged-*": "Wood Table Aged",
   "block-woodtable-acacia-*": "Wood Table Acacia",
@@ -2576,7 +2360,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-woodtable-redcedar-*": "Wood Table Red Cedar",
  "block-woodtable-satinash-*": "Wood Table Satin Ash",
 
-// curtain variants //
 
   "block-curtain-black-up-*": "Black Curtain",
   "block-curtain-black-middle-*": "Black Curtain",
@@ -2603,7 +2386,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-curtain-yellow-up-*": "Yellow Curtain",
   "block-curtain-yellow-middle-*": "Yellow Curtain",
 
-// fancy curtain variants //
 
   "block-fancycurtain-black-up-*": "Black Fancy Curtain",
   "block-fancycurtain-black-middle-*": "Black Fancy Curtain",
@@ -2642,7 +2424,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-fancycurtain-yellow-middle-*": "Yellow Fancy Curtain",
   "block-fancycurtain-yellow-down-*": "Yellow Fancy Curtain",
 
-// sofa variants //
 
   "block-sofa-blue-*": "Blue Sofa",
   "block-sofa-green-*": "Green Sofa",
@@ -2689,8 +2470,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-gothictable-*": "Gothic Table",
   "block-pileofletters-*": "Pile of Letters",
 
-
-// fancy gothic chair red variants // 
 
   "block-fancygothicchairred-aged-*": "Aged Red Fancy Gothic Chair",
   "block-fancygothicchairred-acacia-*": "Acacia Red Fancy Gothic Chair",
@@ -2744,7 +2523,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-fancygothicchairred-redcedar-*": "Red Fancy Gothic Chair Red Cedar",
  "block-fancygothicchairred-satinash-*": "Red Fancy Gothic Chair Satin Ash",
 
-// inner cabinet variant //
 
   "block-innercabinet-aged-*": "Inner Cabinet Aged",
   "block-innercabinet-acacia-*": "Inner Cabinet Acacia",
@@ -2797,7 +2575,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-innercabinet-redcedar-*": "Inner Cabinet Red Cedar",
  "block-innercabinet-satinash-*": "Inner Cabinet Satin Ash",
 
-// upper inner cabinet variant //
 
   "block-upperinnercabinet-aged-*": "Upper Inner Cabinet Aged",
   "block-upperinnercabinet-acacia-*": "Upper Inner Cabinet Acacia",
@@ -2850,7 +2627,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-upperinnercabinet-redcedar-*": "Upper Inner Cabinet Red Cedar",
  "block-upperinnercabinet-satinash-*": "Upper Inner Cabinet Satin Ash",
 
-// fancy inner cabinet variants // 
 
   "block-fancyinnercabinet-aged-*": "Fancy Inner Cabinet Aged",
   "block-fancyinnercabinet-acacia-*": "Fancy Inner Cabinet Acacia",
@@ -2903,7 +2679,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-fancyinnercabinet-redcedar-*": "Fancy Inner Cabinet Red Cedar",
  "block-fancyinnercabinet-satinash-*": "Fancy Inner Cabinet Satin Ash",
 
-// fancy upper corner cabinet variants //
 
   "block-fancyuppercornercabinet-aged-*": "Fancy Upper Corner Cabinet Aged",
   "block-fancyuppercornercabinet-acacia-*": "Fancy Upper Corner Cabinet Acacia",
@@ -2956,7 +2731,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
  "block-fancyuppercornercabinet-redcedar-*": "Fancy Upper Corner Cabinet Red Cedar",
  "block-fancyuppercornercabinet-satinash-*": "Fancy Upper Corner Cabinet Satin Ash",
 
-// stone inner cabinet //
 
   "block-stoneinnercabinet-andesite-*": "Stone Inner Cabinet Andesite",
   "block-stoneinnercabinet-basalt-*": "Stone Inner Cabinet Basalt",
@@ -2975,7 +2749,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-stoneinnercabinet-slate-*": "Stone Inner Cabinet Slate",
   "block-stoneinnercabinet-suevite-*": "Stone Inner Cabinet Suevite",
 
-// stone cabinet upper corner //
 
   "block-stonecabinetuppercorner-andesite-*": "Stone Cabinet Upper Corner Andesite",
   "block-stonecabinetuppercorner-basalt-*": "Stone Cabinet Upper Corner Basalt",
@@ -3003,14 +2776,12 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-tableovenwglass-*": "Table Oven with Glass",
   "block-tableovenwglassfancy-*": "Fancy Table Oven with Glass",
 
-// graves //
 
   "block-grave-1-*": "Grave",
   "block-grave-2-*": "Grave",
 
   "block-purplebed-*": "Purple Bed",
 
-// candelabra variants //
 
   "block-tallcandelabra-bismuth-*": "Bismuth Tall Candelabra",
   "block-tallcandelabra-bismuthbronze-*": "Bismuth Bronze Tall Candelabra",
@@ -3042,7 +2813,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-tablecandelabra-tin-*": "Tin Table Candelabra",
   "block-tablecandelabra-tinbronze-*": "Tin Bronze Table Candelabra",
 
-// clutter variants //
 
   "block-cookingclutter-1-*": "Cooking Clutter",
   "block-cookingclutter-2-*": "Cooking Clutter",
@@ -3065,7 +2835,6 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-mailboxbrass-*": "Brass Mail Box",
   "block-primitivemailbox-*": "Primitive Mail Box",
 
-// lamp variants //
 
   "block-metalglasslamp-bismuth-*": "Bismuth Glass Lamp",
   "block-metalglasslamp-bismuthbronze-*": "Bismuth Bronze Glass Lamp",
@@ -3200,7 +2969,7 @@ Wallpapers available at Luxury, Furniture, and Artisan Traders!
   "block-cottagecorestoolwback-pine-*": "Cottage Core Chair (Pine)",
   "block-cottagecorestoolwback-purpleheart-*": "Cottage Core Chair (Purple Heart)",
   "block-cottagecorestoolwback-redwood-*": "Cottage Core Chair (Redwood)",
-  "block-cottagecorestoolwback-walnut-*": "Cottage Core Chair (Walnut)",
+  "block-cottagecorestoolwback-walnut-*": "Cottage Core Chair (Walnut)"
 
 
 }

@@ -28,9 +28,9 @@
     },
     "drawtype": "json",
     "resistance": 3.5,
-	guiTransform: {
-		rotation: { x: -13, y: 163, z: -2 },
-		scale: 1.08
+	"guiTransform": {
+		"rotation": { "x": -13, "y": 163, "z": -2 },
+		"scale": 1.08
 	},
     "sounds": {
         "place": "game:block/planks",

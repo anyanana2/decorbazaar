@@ -3,7 +3,7 @@
   "name": "Decor Bazaar",
   "modid": "decor",
   "description": "Adds various decor blocks",
-  "authors": [ "anyanana", "Feidry", "Cats_"],
-  "version": "1.2.1",
-  "gameversions": [ "1.5.0.3+" ],
+  "authors": [ "anyanana", "Feidry", "Cats_", "Drex_"],
+  "version": "1.22.7",
+  "gameversions": [ "1.22.7+" ]
 }
