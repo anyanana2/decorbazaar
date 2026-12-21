@@ -2,11 +2,11 @@
     "code": "woodsinglesink",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
     "behaviors": [{ "name": "HorizontalOrientable" }],
-	attributes: {
-		canChisel: false,
-		"handbook": { groupBy: ["woodsinglesink-*"] },
-		chiselShapeFromCollisionBox: true,
-		liquidBarrierOnSides: { "woodsinglesink-*": [ 1.0, 1.0, 1.0, 1.0 ]
+	"attributes": {
+		"canChisel": false,
+		"handbook": { "groupBy": ["woodsinglesink-*"] },
+		"chiselShapeFromCollisionBox": true,
+		"liquidBarrierOnSides": { "woodsinglesink-*": [ 1.0, 1.0, 1.0, 1.0 ]
 		}
 	},
     "variantgroups": [
@@ -35,29 +35,29 @@
     ],
 "shapeByType": {
 
-         "*-north": { "base": "block/kitchendecor/woodsinglesink", rotateY: 0 },
-         "*-east": { "base": "block/kitchendecor/woodsinglesink", rotateY: 270 },
-         "*-south": { "base": "block/kitchendecor/woodsinglesink", rotateY: 180 },
-         "*-west": { "base": "block/kitchendecor/woodsinglesink", rotateY: 90 }
+         "*-north": { "base": "block/kitchendecor/woodsinglesink", "rotateY": 0 },
+         "*-east": { "base": "block/kitchendecor/woodsinglesink", "rotateY": 270 },
+         "*-south": { "base": "block/kitchendecor/woodsinglesink", "rotateY": 180 },
+         "*-west": { "base": "block/kitchendecor/woodsinglesink", "rotateY": 90 }
      },
-	blockmaterial: "wood",
+	"blockmaterial": "wood",
 	"replaceable": 300,
-	drawtype: "json",
-	resistance: 2,
-	faceCullMode: "NeverCull",
-	lightAbsorption: 0,
-	emitSideAo: {all: false },
-	sideAo: { all: false },
-	sideopaque: {
-		all: false
+	"drawtype": "json",
+	"resistance": 2,
+	"faceCullMode": "NeverCull",
+	"lightAbsorption": 0,
+	"emitSideAo": {"all": false },
+	"sideAo": { "all": false },
+	"sideopaque": {
+		"all": false
 	},
-	sidesolid: {
-		up: false,
-		down: false,
-		north: true,
-		south: true,
-		east: true,
-		west: true
+	"sidesolid": {
+		"up": false,
+		"down": false,
+		"north": true,
+		"south": true,
+		"east": true,
+		"west": true
 	},
     "texturesByType": {
         "*": {
@@ -72,6 +72,6 @@
         "walk": "game:walk/stone"
     },
 	"guiTransform": {
-		rotation: { x: -22.6, y: 144, z: 0 }
+		"rotation": { "x": -22.6, "y": 144, "z": 0 }
 	}
 }

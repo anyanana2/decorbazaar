@@ -1,9 +1,9 @@
 [
 	{
-		ingredientPattern: "GQG,CGC",
-	   	ingredients: {
-	   	"C": { type: "item", code: "game:candle", quantity: 1 },
-	   	"Q": { type: "item", code: "game:clearquartz", quantity: 1 },
+		"ingredientPattern": "GQG,CGC",
+	   	"ingredients": {
+	   	"C": { "type": "item", "code": "game:candle", "quantity": 1 },
+	   	"Q": { "type": "item", "code": "game:clearquartz", "quantity": 1 },
 		"G": { "allowedVariants": [
 			    "aged",
                 "acacia",
@@ -20,10 +20,10 @@
                 "walnut"
 					],
 				
-			"type": "item", name: "wood", code: "game:plank-*", quantity: 4 },
+			"type": "item", "name": "wood", "code": "game:plank-*", "quantity": 4 }
 	   	},
-	   	width: 3,
-	   	height: 2,
-	   	output: { type: "block", code: "decor:woodroundsconce-{wood}-normal-north", quantity: 2 }
+	   	"width": 3,
+	   	"height": 2,
+	   	"output": { "type": "block", "code": "decor:woodroundsconce-{wood}-normal-north", "quantity": 2 }
 	}
 ]

@@ -1,7 +1,7 @@
 {
     "attributes": {
         "dialogTitleLangCode": "Cabinet Storage",
-		"handbook": { groupBy: ["stonedrawers-*"] },
+		"handbook": { "groupBy": ["stonedrawers-*"] },
         "inventoryClassName": "Cabinet",
         "pieFormingSurface": true,
         "quantitySlots": 8
@@ -44,12 +44,12 @@
     "lightAbsorption": 0,
     "materialDensity": 400,
     "resistance": 3.5,
-shapeByType: {
+"shapeByType": {
 
-         "*-north": { base: "block/cabinets/stonedrawers", rotateY: 0 },
-         "*-east": { base: "block/cabinets/stonedrawers", rotateY: 270 },
-         "*-south": { base: "block/cabinets/stonedrawers", rotateY: 180 },
-         "*-west": { base: "block/cabinets/stonedrawers", rotateY: 90 }
+         "*-north": { "base": "block/cabinets/stonedrawers", "rotateY": 0 },
+         "*-east": { "base": "block/cabinets/stonedrawers", "rotateY": 270 },
+         "*-south": { "base": "block/cabinets/stonedrawers", "rotateY": 180 },
+         "*-west": { "base": "block/cabinets/stonedrawers", "rotateY": 90 }
      },
     "sideopaque": {
         "all": "false",

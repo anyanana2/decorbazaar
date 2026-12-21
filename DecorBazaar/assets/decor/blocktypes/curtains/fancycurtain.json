@@ -1,7 +1,7 @@
 {
 	"code": "fancycurtain",
 "attributes": {
-		"handbook": { groupBy: ["fancycurtain-*"] }
+		"handbook": { "groupBy": ["fancycurtain-*"] }
 },
 	"behaviors": [ {"name": "HorizontalOrientable"},
 		{
@@ -18,10 +18,10 @@
 		{ "code": "side", "loadFromProperties": "abstract/horizontalorientation" }
 	],
 	"shapeByType": {
-		"*-north": { "base": "block/curtains/curtain-{state}", rotateY: 0 },
-		"*-west": { "base": "block/curtains/curtain-{state}", rotateY: 90 },
-		"*-south": { "base": "block/curtains/curtain-{state}", rotateY: 180 },
-		"*-east": { "base": "block/curtains/curtain-{state}", rotateY: 270 }
+		"*-north": { "base": "block/curtains/curtain-{state}", "rotateY": 0 },
+		"*-west": { "base": "block/curtains/curtain-{state}", "rotateY": 90 },
+		"*-south": { "base": "block/curtains/curtain-{state}", "rotateY": 180 },
+		"*-east": { "base": "block/curtains/curtain-{state}", "rotateY": 270 }
 	},
     "texturesByType": {
         "*-up-*": { "color": {"base": "block/bazaar/fabric/curtains/fancy/{color}curtainup" }},
@@ -44,7 +44,7 @@
 	},
 	"combustibleProps": {
 		"burnTemperature": 600,
-		"burnDuration": 30,
+		"burnDuration": 30
 	},
 	"sounds": {
 		"place": "game:block/cloth",
@@ -73,11 +73,11 @@
 	"collisionbox": null,
 		
 		"guiTransform": {
-		"rotation": { x: -22.6, y: 135, z: 0 }
+		"rotation": { "x": -22.6, "y": 135, "z": 0 }
 	},
 		"tpHandTransform": {
-		"translation": { x: -0.9, y: -0.7, z: -1 },
-		"rotation": { x: 0, y: 0, z: -100 },
+		"translation": { "x": -0.9, "y": -0.7, "z": -1 },
+		"rotation": { "x": 0, "y": 0, "z": -100 },
 		"scale": 0.4
 	}
 }

@@ -2,7 +2,7 @@
     "code": "vegstorage",
     "entityClass": "GenericTypedContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "Container"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "Container"}],
     "entityBehaviors": [{"name": "Animatable" }],
     "variantgroups": [
         {
@@ -47,22 +47,22 @@
             "loadFromProperties": "abstract/horizontalorientation"
         }
     ],
-	attributes: {
-		inventoryClassName: "chest",
-		"handbook": { groupBy: ["vegstorage-*"] },
-		dialogTitleLangCode: "Vegetable Storage",
+	"attributes": {
+		"inventoryClassName": "chest",
+		"handbook": { "groupBy": ["vegstorage-*"] },
+		"dialogTitleLangCode": "Vegetable Storage",
 		"quantitySlots": "12",
-		spoilSpeedMulByFoodCat: 
+		"spoilSpeedMulByFoodCat": 
 			{
 				"vegetable": 0.1
 			}
 		},
-shapeByType: {
+"shapeByType": {
 
-         "*-north": { base: "decor:block/kitchendecor/vegstorage", rotateY: 0 },
-         "*-east": { base: "decor:block/kitchendecor/vegstorage", rotateY: 270 },
-         "*-south": { base: "decor:block/kitchendecor/vegstorage", rotateY: 180 },
-         "*-west": { base: "decor:block/kitchendecor/vegstorage", rotateY: 90 }
+         "*-north": { "base": "decor:block/kitchendecor/vegstorage", "rotateY": 0 },
+         "*-east": { "base": "decor:block/kitchendecor/vegstorage", "rotateY": 270 },
+         "*-south": { "base": "decor:block/kitchendecor/vegstorage", "rotateY": 180 },
+         "*-west": { "base": "decor:block/kitchendecor/vegstorage", "rotateY": 90 }
      },
     "blockmaterial": "Wood",
   "lightAbsorption": 0,
@@ -85,7 +85,7 @@ shapeByType: {
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	guiTransform: {
-		rotation: { x: -22.6, y: 148, z: 0 }
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 148, "z": 0 }
 	}
 }

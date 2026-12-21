@@ -9,7 +9,7 @@
 	},
 	"textures": {
 		"baguette": "C:/Games/Vintagestory/Mods/decorbazaar/assets/decor/textures/block/bazaar/food/baguette",
-		"basket": "C:/Games/Vintagestory/Mods/decorbazaar/assets/decor/textures/block/bazaar/weave/basket"
+		"basket": "game:item/bag/basket/reed"
 	},
 	"elements": [
 		{

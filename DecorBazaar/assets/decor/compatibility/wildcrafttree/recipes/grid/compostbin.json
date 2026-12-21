@@ -1,7 +1,7 @@
 [
 	{
-		ingredientPattern: "S,G",
-	   	ingredients: {
+		"ingredientPattern": "S,G",
+	   	"ingredients": {
 		"S": { "allowedVariants": [
 	"bearnut", 
 	"beech", 
@@ -36,11 +36,11 @@
 "satinash",
 	"ohia"
 		],
-		type: "item", name: "wood", code: "wildcrafttree:plank-*", quantity: 4 },
-	   	"G": { type: "item", code: "game:rot", quantity: 1 },
+		"type": "item", "name": "wood", "code": "wildcrafttree:plank-*", "quantity": 4 },
+	   	"G": { "type": "item", "code": "game:rot", "quantity": 1 }
 	   	},
-	   	width: 1,
-	   	height: 2,
-	   	output: { type: "block", code: "decor:compostbin-{wood}-north", quantity: 1 }
+	   	"width": 1,
+	   	"height": 2,
+	   	"output": { "type": "block", "code": "decor:compostbin-{wood}-north", "quantity": 1 }
 	}
 ]

@@ -1,7 +1,7 @@
 {
     "code": "brasstable",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "UnstableFalling"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "UnstableFalling"}],
     "attributes": {
 		"pieFormingSurface": true
      },
@@ -26,11 +26,11 @@
 	"up": "true"
     },
 	"textures": {
-		"0": { base: "game:block/metal/ingot/brass" },
-		"1": { base: "game:block/glass/quartz" }
+		"0": { "base": "game:block/metal/ingot/brass" },
+		"1": { "base": "game:block/glass/quartz" }
 	},
     "resistance": 3.5,
-	selectionBox: { x1: 0.0625, y1: 0.875, z1: 0.0625, x2: 0.9375, y2: 1, z2: 0.9375 },
+	"selectionBox": { "x1": 0.0625, "y1": 0.875, "z1": 0.0625, "x2": 0.9375, "y2": 1, "z2": 0.9375 },
     "materialDensity": 400,
     "sounds": {
         "place": "game:block/planks",

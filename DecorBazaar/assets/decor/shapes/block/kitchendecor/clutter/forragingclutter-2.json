@@ -8,22 +8,22 @@
 	"textureSizes": {
 	},
 	"textures": {
-		"beardedtooth": "game:block/plant/mushroom/beardedtooth/beardedtooth",
-		"mane": "game:block/plant/mushroom/beardedtooth/mane",
-		"blacktrumpet": "game:block/plant/mushroom/blacktrumpet/blacktrumpet",
-		"stipe": "game:block/plant/mushroom/bolete/stipe",
-		"cap": "game:block/plant/mushroom/fieldmushroom/cap",
+		"beardedtooth": "game:block/plant/mushroom/beardedtooth",
+		"mane": "game:block/plant/mushroom/beardedtoothmane",
+		"blacktrumpet": "game:block/plant/mushroom/blacktrumpet",
+		"stipe": "game:block/plant/mushroom/flyagaricstipe",
+		"cap": "game:block/plant/mushroom/fieldmushroomcap",
 		"gills": "game:block/plant/mushroom/gills",
-		"greencrackedrussula": "game:block/plant/mushroom/greencrackedrussula/greencrackedrussula",
-		"pores": "game:block/plant/mushroom/pores",
-		"redwinecap": "game:block/plant/mushroom/redwinecap/redwinecap",
-		"sagemushroom": "game:block/plant/mushroom/sagemushroom/sagemushroom",
-		"witchhat": "game:block/plant/mushroom/witchhat/witchhat",
+		"greencrackedrussula": "game:block/plant/mushroom/greencrackedrussula",
+		"pores": "game:block/plant/mushroom/fieldmushroompores",
+		"redwinecap": "game:block/plant/mushroom/redwinecap",
+		"sagemushroom": "game:block/plant/mushroom/sagemushroom",
+		"witchhat": "game:block/plant/mushroom/witchhat",
 		"lid": "game:block/reed/basket/normal-lid",
 		"sidesSN": "game:block/reed/basket/normal-northsouth",
 		"sidesWE": "game:block/reed/basket/normal-westeast",
-		"handle": "game:item/tool/material/handle",
-		"material": "game:item/tool/material/iron"
+		"handle": "game:block/wood/debarked/oak",
+		"material": "game:block/metal/ingot/iron"
 	},
 	"elements": [
 		{

@@ -2,9 +2,19 @@
     "code": "primitivemailbox",
     "entityClass": "GenericContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "Container"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "Container"},
+        {
+			"name": "Multiblock",
+			"propertiesByType": {
+				"*-north": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-east": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-south": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-west": { "sizex": 1, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } }
+			}
+		}
+    ],
     "variantgroups": [{ "code": "side", "loadFromProperties": "abstract/horizontalorientation" }],
-	attributes: {
+	"attributes": {
 		"inventoryClassName": "Cabinet",
 		"quantitySlots": "12",
 		"dialogTitleLangCode": "Mail"
@@ -35,8 +45,8 @@
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	selectionBox: { x1: 0.25, y1: 0, z1: 0.25, x2: 0.75, y2: 1, z2: 0.75 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 152, z: 0 }
-	},
+	"selectionBox": { "x1": 0.25, "y1": 0, "z1": 0.25, "x2": 0.75, "y2": 1, "z2": 0.75 },
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 152, "z": 0 }
+	}
 }

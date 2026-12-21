@@ -2,15 +2,15 @@
     "code": "twinestorage",
     "entityClass": "GenericContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [ {name: "HorizontalAttachable", properties: {  dropBlockFace: "east" }}, {name: "Container"}],
+    "behaviors": [ {"name": "HorizontalAttachable", "properties": {  "dropBlockFace": "east" }}, {"name": "Container"}],
     "attributes": {
 		"inventoryClassName": "Cabinet",
 		"quantitySlots": 16,
 		"dialogTitleLangCode": "Twine Storage"
 	},
     "variantgroups": [
-		{ code:"type", states: ["normal"] },
-		{ code:"side", loadFromProperties: "abstract/horizontalorientation" }
+		{ "code":"type", "states": ["normal"] },
+		{ "code":"side", "loadFromProperties": "abstract/horizontalorientation" }
 	],
     "shape": {
         "base": "block/twinestorage",
@@ -36,22 +36,22 @@
         "walk": "game:walk/stone"
     },
     "collisionBox": { 
-			x1: -0.0624, y1: 0, z1: 0, x2: 1, y2: 1, z2: 0.125,
-			rotateYByType: {
+			"x1": -0.0624, "y1": 0, "z1": 0, "x2": 1, "y2": 1, "z2": 0.125,
+			"rotateYByType": {
 			"*-east": 270,
 			"*-west": 90,
 			"*-south": 180
 			}
 },
     "selectionBox": { 
-			x1: -0.0624, y1: 0, z1: 0, x2: 1, y2: 1, z2: 0.125,
-			rotateYByType: {
+			"x1": -0.0624, "y1": 0, "z1": 0, "x2": 1, "y2": 1, "z2": 0.125,
+			"rotateYByType": {
 			"*-east": 270,
 			"*-west": 90,
 			"*-south": 180
 			}
 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 147, z: 0 }
-	},
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 147, "z": 0 }
+	}
 }

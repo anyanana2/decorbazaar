@@ -1,8 +1,8 @@
 [
 	{
-		ingredientPattern: "_A_,GGG",
-	   	ingredients: {
-	   	"A": { type: "item", code: "game:clay-blue", quantity: 4 },
+		"ingredientPattern": "_A_,GGG",
+	   	"ingredients": {
+	   	"A": { "type": "item", "code": "game:clay-blue", "quantity": 4 },
 	   	"G": { "allowedVariants": [
 	"bearnut", 
 	"beech", 
@@ -37,10 +37,10 @@
 "satinash",
 	"ohia"
 		],
-		type: "item", name: "wood", code: "wildcrafttree:plank-*", quantity: 1 },
+		"type": "item", "name": "wood", "code": "wildcrafttree:plank-*", "quantity": 1 }
 	   	},
-	   	width: 3,
-	   	height: 2,
-	   	output: { type: "block", code: "decor:decoshelf-{wood}-north", quantity: 1}
+	   	"width": 3,
+	   	"height": 2,
+	   	"output": { "type": "block", "code": "decor:decoshelf-{wood}-north", "quantity": 1}
 	}
 ]

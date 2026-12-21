@@ -2,9 +2,9 @@
     "code": "picnicbasket",
     "entityClass": "GenericContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "Container"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "Container"}],
     "variantgroups": [{ "code": "side", "loadFromProperties": "abstract/horizontalorientation" }],
-	attributes: {
+	"attributes": {
 		"inventoryClassName": "Cabinet",
 		"quantitySlots": "12",
 		"dialogTitleLangCode": "Picnic Basket"
@@ -29,16 +29,16 @@
     "drawtype": "json",
 "textures": {
 		"ginghamred": { "base": "block/bazaar/fabric/ginghamred" },
-		"basket": { "base": "game:item/bag/basket/basket" }
+		"basket": { "base": "game:item/bag/basket/reed" }
 	},
     "resistance": 3.5,
-	collisionBox: { x1: 0.125, y1: 0, z1: 0.125, x2: 0.875, y2: 0.4375, z2: 0.875 },
-	selectionBox: { x1: 0.125, y1: 0, z1: 0.125, x2: 0.875, y2: 0.4375, z2: 0.875 },
+	"collisionBox": { "x1": 0.125, "y1": 0, "z1": 0.125, "x2": 0.875, "y2": 0.4375, "z2": 0.875 },
+	"selectionBox": { "x1": 0.125, "y1": 0, "z1": 0.125, "x2": 0.875, "y2": 0.4375, "z2": 0.875 },
     "sounds": {
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	guiTransform: {
-		rotation: { x: -22.6, y: 147, z: 0 }
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 147, "z": 0 }
 	}
 }

@@ -1,202 +1,8 @@
 {
   "game:tabname-decorbazaar": "装飾バザー",
   "game:decorbazaar-quickstart-title": "装飾バザー（Decor Bazaar）",
-  "game:decorbazaar-quickstart-text": "私のMODをご利用いただきありがとうございます！このMODはゲームに装飾アイテムを追加します。MODの開発を手伝ってくれる人がいらっしゃいましたら、Discordの@anyananaまでご連絡ください。お風呂機能を提供してくれた@EightTonnesofCrabに感謝します。コンロと焚き火機能を提供してくれた@Feidryに感謝します！日本語に翻訳してくれたRikeiRに感謝します！お楽しみください！
+  "game:decorbazaar-quickstart-text": "私のMODをご利用いただきありがとうございます！このMODはゲームに装飾アイテムを追加します。MODの開発を手伝ってくれる人がいらっしゃいましたら、Discordの@anyananaまでご連絡ください。お風呂機能を提供してくれた@EightTonnesofCrabに感謝します。コンロと焚き火機能を提供してくれた@Feidryに感謝します！日本語に翻訳してくれたRikeiRに感謝します！お楽しみください！\n\n1.1.6の新しいブロック：新しいメタルシンク、新しいウッドシンク、ヒノキのシングルシンクが解放され、基本的な木のキッチンセットと石のキッチンセットにマッチするよう、すべての木のタイプと石のタイプが追加されました。シングルシンクはダブルシンクのように水を溜めることができます。また、コテージコアのテーブルとスツールを解放し、モデルを改良し、すべての種類の木材を使えるようにしました。コテージコアテーブルには、ダブルテーブル（キャンドル付き）とシングルバージョン（キャンドルなし）があります。コテージコアスツールには、オリジナルバージョンと背もたれ付きスツールがあります。\n\nアイテムリスト：\n\nオーブン：\nこれらは当然オーブンとして機能します。自立型3種、卓上型3種、壁埋め込み型1種の計7タイプあります。\n\n自立型オーブンを置くには、まずオーブンを置きたい場所に仮のブロックを置く必要があります。土のブロックでもかまいません。その後、仮ブロックの上に自立型オーブンを置き、仮ブロックを破壊します。じゃじゃーん！ 下に豪華なものが付いたオーブンです。\n\n<a href=\"handbooksearch://鉄のオーブン\">鉄のオーブン</a>は壁に設置するように作られています。\n<a href=\"handbooksearch://石のオーブン\">石のオーブン</a>は自立型オーブンです (上記の注を参照してください！)。\n<a href=\"handbooksearch://ガラス付きオーブン\">ガラス付きオーブン</a>は自立型オーブンです (上記の注を参照してください！)。\n<a href=\"handbooksearch://ガラス付きファンシーオーブン\">ガラス付きファンシーオーブン</a>は自立型オーブンです (上記の注を参照してください！)。\n<a href=\"handbooksearch://石の卓上オーブン\">石の卓上オーブン</a>\n<a href=\"handbooksearch://ガラス付き卓上オーブン\">ガラス付き卓上オーブン</a>\n<a href=\"handbooksearch://ガラス付きファンシー卓上オーブン\">ガラス付きファンシー卓上オーブン</a>\n\n\nコンロ：これらのコンロは今では焚き火として機能します！@Feidryに感謝します！\n<a href=\"handbooksearch://石のコンロ\">石のコンロ</a>\n<a href=\"handbooksearch://鋳鉄のコンロ\">鋳鉄のコンロ</a>\n<a href=\"handbooksearch://薪付き鋳鉄のコンロ\">薪付き鋳鉄のコンロ</a>\n<a href=\"handbooksearch://鋳鉄のコンロ v2\">鋳鉄のコンロ V2</a>\n<a href=\"handbooksearch://鋳鉄の暖炉\">鋳鉄の暖炉</a>\n\n\n風呂場の装飾：\n<a href=\"handbooksearch://ビクトリア朝風のトイレ\">ビクトリア朝風のトイレ</a>\n<a href=\"handbooksearch://ビクトリア朝風のシンク\">ビクトリア朝風のシンク</a>\n<a href=\"handbooksearch://爪足浴槽\">爪足浴槽</a>はバケツ100杯分の水を入れることができます。 \n<a href=\"handbooksearch://洗濯槽\">洗濯槽</a>\n<a href=\"handbooksearch://リネンバスケット\">リネンバスケット</a>\n<a href=\"handbooksearch://物干し竿\">物干し竿</a>\n<a href=\"handbooksearch://タオル掛け\">タオル掛け</a>\n\n\nカーペット：\n<a href=\"handbooksearch://カーペット\">カーペット</a>：色はブルー、ダークブラック、ギンガムレッド、グリーン、ニュートラル、レッド、ホワイト、ホワイトドット、イエローフラワー、ダークファンシー、ダークフローラルがあります。\n\n\nベッド：\nすべてのベッドは機能します！ :)\n<a href=\"handbooksearch://真鍮のベッド\">真鍮のベッド</a>\n<a href=\"handbooksearch://棺桶ベッド\">棺桶ベッド</a>\n<a href=\"handbooksearch://花のベッド\">花のベッド</a>\n<a href=\"handbooksearch://紫色のベッド\">紫色のベッド</a>\n\n\nテーブル：\n<a href=\"handbooksearch://サイドテーブル\">サイドテーブル</a>：右クリックでバリエーションが変わります！\n<a href=\"handbooksearch://真鍮のテーブル\">真鍮のテーブル</a>\n<a href=\"handbooksearch://コーヒーテーブル\">コーヒーテーブル</a>：右クリックで種類が変わります！\n<a href=\"handbooksearch://コテージコアテーブル\">コテージコアテーブル</a>：テーブルはすべての木のバリエーションがあり、シングルとダブルバージョンがあります。\n\n\n<a href=\"handbooksearch://ゴシックテーブル\">ゴシックテーブル</a>\n\n貯蔵容器：食品の保存期間が設定されているものもあります。\n<a href=\"handbooksearch://肉の貯蔵容器\">肉の貯蔵容器</a>：モデルとテクスチャはDiscordのBORGARさんによるものです。ありがとうございます! 腐敗率があります。\n<a href=\"handbooksearch://亜麻布の貯蔵容器\">亜麻布の貯蔵容器</a>\n<a href=\"handbooksearch://骨の貯蔵容器\">骨の貯蔵容器</a>\n<a href=\"handbooksearch://脂の貯蔵容器\">脂の貯蔵容器</a>\n<a href=\"handbooksearch://ハチミツの貯蔵容器\">ハチミツの貯蔵容器</a>\n<a href=\"handbooksearch://裁縫棚\">裁縫棚</a>\n<a href=\"handbooksearch://より糸収納庫\">より糸収納庫</a>\n<a href=\"handbooksearch://壁掛け野菜収納庫\">壁掛け野菜収納庫</a>は腐敗率があります。\n<a href=\"handbooksearch://野菜収納庫\">野菜収納庫</a>は腐敗率があります。\n<a href=\"handbooksearch://パンの箱\">パンの箱</a>は腐敗率があります。\n<a href=\"handbooksearch://堆肥箱\">堆肥箱</a>は外気温に応じて腐敗が加速します。\n<a href=\"handbooksearch://ワードローブ\">ワードローブ</a>\n\n散乱物：\n<a href=\"handbooksearch://料理の散乱物\">料理の散乱物</a>：右クリックで種類が変わります！\n<a href=\"handbooksearch://狩猟採集の散乱物\">狩猟採集の散乱物</a>：右クリックで種類が変わります！ (<a href=\"handbooksearch://キッチンの散乱物\">キッチンの散乱物</a>\n<a href=\"handbooksearch://風呂場の散乱物\">風呂場の散乱物</a>\n\nキッチン：\nL字型のキッチンをお探しの方のために、すべてのキャビネットバリエーションにインナータイプとコーナータイプが追加されました！\n\n<a href=\"handbooksearch://キャビネット左\">キャビネット左</a>：収納スロットがあります。\n<a href=\"handbooksearch://キャビネット右\">キャビネット右</a>：収納スロットがあります。\n<a href=\"handbooksearch://キャビネット左上\">キャビネット左上</a>：収納スロットがあります。\n<a href=\"handbooksearch://キャビネット右上\">キャビネット右上</a>：収納スロットがあります。\n<a href=\"handbooksearch://オープンキャビネット\">オープンキャビネット</a>\n\nシンク：\nすべてのシンクに水を溜めることができます。そのためには、水ブロック (クリエイティブ) を配置するか、シンク/水源を配置するブロックにバケツの水を空ける必要があります。次に、水が流れている場所の上にシンクを配置します。正しく行えば、水は溢れなくなり、シンク内に完全に収まるはずです。 シンクの水は無限です！\n<a href=\"handbooksearch://シングル石のシンク\">シングル石のシンク</a>は石のキッチンセットにマッチするようにデザインされています。\n<a href=\"handbooksearch://シングル木のシンク\">シングル木のシンク</a>は木のキッチンセットにマッチするようにデザインされています。\n<a href=\"handbooksearch://ダブル木のシンク\">ダブル木のシンク</a>：シンクの左側には水が溜まります。\n<a href=\"handbooksearch://ダブル石のシンク\">ダブル石のシンク</a>：シンクの左側には水が溜まります。\n\n<a href=\"handbooksearch://石のキャビネット\">石のキャビネットとアイランド</a>：収納スロットがあります。\n<a href=\"handbooksearch://石の引き出し\">石の引き出しとアイランド</a>：収納スロットがあります。\n<a href=\"handbooksearch://石のキャビネット上部\">石のキャビネット上部</a>：収納スロットがあります。\n<a href=\"handbooksearch://石の棚\">石の棚</a>には収納スロットがあります。\n\n<a href=\"handbooksearch://ファンシーキャビネット\">ファンシーキャビネットとアイランド</a>：収納スロットがあります。\n<a href=\"handbooksearch://ファンシーキャビネット上部\">ファンシーキャビネット上部</a>：収納スロットがあります。\n\nキッチンの装飾：\n<a href=\"handbooksearch://陶器の黄色い鍋\">陶器の黄色い鍋</a>\n<a href=\"handbooksearch://水差し\">水差し</a>\n<a href=\"handbooksearch://グラストレー\">グラストレー</a>\n<a href=\"handbooksearch://テーブルセット\">テーブルセット</a>：右クリックで種類が変わります！\n<a href=\"handbooksearch://装飾棚\">装飾棚</a>\n<a href=\"handbooksearch://皿立て\">皿立て</a>\n<a href=\"handbooksearch://鍋とフライパン\">鍋とフライパン</a>\n<a href=\"handbooksearch://マグカップラック\">マグカップラック</a>\n<a href=\"handbooksearch://パンかご\">パンかご</a>\n<a href=\"handbooksearch://ティーセット\">ティーセット</a>\n<a href=\"handbooksearch://スパイスラック\">スパイスラック</a>\n<a href=\"handbooksearch://キッチンの棚\">キッチンの棚</a>\n<a href=\"handbooksearch://ハーブラック\">ハーブラック</a>\n\nランプ：\nすべてのランプは機能します！ 燭台には、他の金属製と同様に、古びたバージョンも追加されました。\n<a href=\"handbooksearch://金属のランプ\">金属のランプ</a>：右クリックで種類が変わります！\n<a href=\"handbooksearch://金属の燭台\">金属の燭台</a> \n<a href=\"handbooksearch://木の燭台\">木の燭台</a> \n<a href=\"handbooksearch://ゴシックランプ\">ゴシックランプ</a> \n<a href=\"handbooksearch://背の高い燭台\">背の高い燭台</a> \n<a href=\"handbooksearch://卓上燭台\">卓上燭台</a> \n\nイス：\n<a href=\"handbooksearch://コテージコアスツール\">コテージコアスツール</a>\n<a href=\"handbooksearch://コテージコアチェア\">コテージコアチェア</a>\n<a href=\"handbooksearch://ファブリックチェア\">ファブリックチェア</a>\n<a href=\"handbooksearch://スツール\">スツール</a>\n<a href=\"handbooksearch://ソファー\">ソファー</a> \n<a href=\"handbooksearch://ビクトリア朝風のラウンジチェア\">ビクトリア朝風のラウンジチェア</a>\n<a href=\"handbooksearch://ゴシックロマンスシート\">ゴシックロマンスシート</a>\n<a href=\"handbooksearch://ファンシーゴシックチェア\">ファンシーゴシックチェア</a>\n<a href=\"handbooksearch://ゴシックフットレスト\">ゴシックフットレスト</a>\n\n\n庭の装飾：\n<a href=\"handbooksearch://庭の看板\">庭の看板</a>\n<a href=\"handbooksearch://ハチの看板\">ハチの看板</a>\n<a href=\"handbooksearch://鉢植えベンチ\">鉢植えベンチ</a>には種子用の収納スロットがあります。\n<a href=\"handbooksearch://種子保管庫\">種子保管庫</a>には種子用の収納スロットがあります。\n<a href=\"handbooksearch://テラコッタ\">テラコッタの植木鉢</a>は機能します。\n<a href=\"handbooksearch://青い植木鉢\">青い植木鉢</a>は機能します。\n<a href=\"handbooksearch://紫と金色の植木鉢\">紫と金色の植木鉢</a>は機能します。\n\n\nカーテン：\n<a href=\"handbooksearch://カーテン\">カーテン</a>：右クリックで上部（ロッドを含む）、中央、または下部を切り替えられます。現在は無地タイプとファンシータイプがあります。色は、ブラック、ブルー、ブラウン、グレー、グリーン、オレンジ、ピンク、プレーン、パープル、レッド、ホワイト、およびイエローがあります。\n\n郵便箱:\n<a href=\"handbooksearch://郵便箱\">郵便箱</a>はただの飾りです。\n\nランダムなもの：\n<a href=\"handbooksearch://バターチャーン\">バターチャーン</a>\n<a href=\"handbooksearch://木の棚\">木の棚</a>：右クリックで種類が変わります！\n<a href=\"handbooksearch://魔法のアイテム\">魔法のアイテム</a>\n<a href=\"handbooksearch://地図製作者の地図\">地図製作者の地図</a>\n<a href=\"handbooksearch://真鍮の鏡\">真鍮の鏡</a>\n<a href=\"handbooksearch://真鍮のロウソク棚\">真鍮のロウソク棚</a>\n<a href=\"handbooksearch://キノコのクローシュ\">キノコのクローシュ</a>\n<a href=\"handbooksearch://手紙の山\">手紙の山</a>\n<a href=\"handbooksearch://墓碑\">墓碑</a>：右クリックで種類が変わります！\n\n\nタイルブロック：\n<a href=\"handbooksearch://ベージュのタイル\">ベージュのタイル</a>\n<a href=\"handbooksearch://グレーのタイル\">グレーのタイル</a>\n<a href=\"handbooksearch://アンスロタイル\">アンスロタイル</a>\n<a href=\"handbooksearch://紫色のタイル\">古びた紫色のタイル</a>\n<a href=\"handbooksearch://古いピンク色のタイル\">古いピンク色のタイル</a>\n<a href=\"handbooksearch://金色正方形のタイル\">金色正方形のタイル</a>\n<a href=\"handbooksearch://金色流星のタイル\">金色流星のタイル</a>\n\n\n絵画：高級品商人、家具商人、工芸商人から購入できます！\n<a href=\"handbooksearch://穀物畑\">穀物畑</a>\n<a href=\"handbooksearch://丘の上の家\">丘の上の家</a>\n<a href=\"handbooksearch://孤独な墓\">孤独な墓</a>\n<a href=\"handbooksearch://白い花\">白い花</a>\n\n\n壁紙：高級品商人、家具商人、工芸商人から購入できます！\n<a href=\"handbooksearch://魚の壁紙\">魚の壁紙</a>\n<a href=\"handbooksearch://真夜中の壁紙\">真夜中の壁紙</a>\n<a href=\"handbooksearch://グリーンパネルの壁紙\">グリーンパネルの壁紙</a>\n<a href=\"handbooksearch://キノコの壁紙\">キノコの壁紙</a>\n<a href=\"handbooksearch://カブトムシの壁紙\">カブトムシの壁紙</a>\n<a href=\"handbooksearch://ダークフローラルの壁紙\">ダークフローラルの壁紙</a>\n<a href=\"handbooksearch://コウモリの壁紙\">コウモリの壁紙</a>\n\n\n",
 
-1.1.6の新しいブロック：新しいメタルシンク、新しいウッドシンク、ヒノキのシングルシンクが解放され、基本的な木のキッチンセットと石のキッチンセットにマッチするよう、すべての木のタイプと石のタイプが追加されました。シングルシンクはダブルシンクのように水を溜めることができます。また、コテージコアのテーブルとスツールを解放し、モデルを改良し、すべての種類の木材を使えるようにしました。コテージコアテーブルには、ダブルテーブル（キャンドル付き）とシングルバージョン（キャンドルなし）があります。コテージコアスツールには、オリジナルバージョンと背もたれ付きスツールがあります。
-
-アイテムリスト：
-
-オーブン：
-これらは当然オーブンとして機能します。自立型3種、卓上型3種、壁埋め込み型1種の計7タイプあります。
-
-自立型オーブンを置くには、まずオーブンを置きたい場所に仮のブロックを置く必要があります。土のブロックでもかまいません。その後、仮ブロックの上に自立型オーブンを置き、仮ブロックを破壊します。じゃじゃーん！ 下に豪華なものが付いたオーブンです。
-
-<a href=\"handbooksearch://鉄のオーブン\">鉄のオーブン</a>は壁に設置するように作られています。
-<a href=\"handbooksearch://石のオーブン\">石のオーブン</a>は自立型オーブンです (上記の注を参照してください！)。
-<a href=\"handbooksearch://ガラス付きオーブン\">ガラス付きオーブン</a>は自立型オーブンです (上記の注を参照してください！)。
-<a href=\"handbooksearch://ガラス付きファンシーオーブン\">ガラス付きファンシーオーブン</a>は自立型オーブンです (上記の注を参照してください！)。
-<a href=\"handbooksearch://石の卓上オーブン\">石の卓上オーブン</a>
-<a href=\"handbooksearch://ガラス付き卓上オーブン\">ガラス付き卓上オーブン</a>
-<a href=\"handbooksearch://ガラス付きファンシー卓上オーブン\">ガラス付きファンシー卓上オーブン</a>
-
-
-コンロ：これらのコンロは今では焚き火として機能します！@Feidryに感謝します！
-<a href=\"handbooksearch://石のコンロ\">石のコンロ</a>
-<a href=\"handbooksearch://鋳鉄のコンロ\">鋳鉄のコンロ</a>
-<a href=\"handbooksearch://薪付き鋳鉄のコンロ\">薪付き鋳鉄のコンロ</a>
-<a href=\"handbooksearch://鋳鉄のコンロ v2\">鋳鉄のコンロ V2</a>
-<a href=\"handbooksearch://鋳鉄の暖炉\">鋳鉄の暖炉</a>
-
-
-風呂場の装飾：
-<a href=\"handbooksearch://ビクトリア朝風のトイレ\">ビクトリア朝風のトイレ</a>
-<a href=\"handbooksearch://ビクトリア朝風のシンク\">ビクトリア朝風のシンク</a>
-<a href=\"handbooksearch://爪足浴槽\">爪足浴槽</a>はバケツ100杯分の水を入れることができます。 
-<a href=\"handbooksearch://洗濯槽\">洗濯槽</a>
-<a href=\"handbooksearch://リネンバスケット\">リネンバスケット</a>
-<a href=\"handbooksearch://物干し竿\">物干し竿</a>
-<a href=\"handbooksearch://タオル掛け\">タオル掛け</a>
-
-
-カーペット：
-<a href=\"handbooksearch://カーペット\">カーペット</a>：色はブルー、ダークブラック、ギンガムレッド、グリーン、ニュートラル、レッド、ホワイト、ホワイトドット、イエローフラワー、ダークファンシー、ダークフローラルがあります。
-
-
-ベッド：
-すべてのベッドは機能します！ :)
-<a href=\"handbooksearch://真鍮のベッド\">真鍮のベッド</a>
-<a href=\"handbooksearch://棺桶ベッド\">棺桶ベッド</a>
-<a href=\"handbooksearch://花のベッド\">花のベッド</a>
-<a href=\"handbooksearch://紫色のベッド\">紫色のベッド</a>
-
-
-テーブル：
-<a href=\"handbooksearch://サイドテーブル\">サイドテーブル</a>：右クリックでバリエーションが変わります！
-<a href=\"handbooksearch://真鍮のテーブル\">真鍮のテーブル</a>
-<a href=\"handbooksearch://コーヒーテーブル\">コーヒーテーブル</a>：右クリックで種類が変わります！
-<a href=\"handbooksearch://コテージコアテーブル\">コテージコアテーブル</a>：テーブルはすべての木のバリエーションがあり、シングルとダブルバージョンがあります。
-
-
-<a href=\"handbooksearch://ゴシックテーブル\">ゴシックテーブル</a>
-
-貯蔵容器：食品の保存期間が設定されているものもあります。
-<a href=\"handbooksearch://肉の貯蔵容器\">肉の貯蔵容器</a>：モデルとテクスチャはDiscordのBORGARさんによるものです。ありがとうございます! 腐敗率があります。
-<a href=\"handbooksearch://亜麻布の貯蔵容器\">亜麻布の貯蔵容器</a>
-<a href=\"handbooksearch://骨の貯蔵容器\">骨の貯蔵容器</a>
-<a href=\"handbooksearch://脂の貯蔵容器\">脂の貯蔵容器</a>
-<a href=\"handbooksearch://ハチミツの貯蔵容器\">ハチミツの貯蔵容器</a>
-<a href=\"handbooksearch://裁縫棚\">裁縫棚</a>
-<a href=\"handbooksearch://より糸収納庫\">より糸収納庫</a>
-<a href=\"handbooksearch://壁掛け野菜収納庫\">壁掛け野菜収納庫</a>は腐敗率があります。
-<a href=\"handbooksearch://野菜収納庫\">野菜収納庫</a>は腐敗率があります。
-<a href=\"handbooksearch://パンの箱\">パンの箱</a>は腐敗率があります。
-<a href=\"handbooksearch://堆肥箱\">堆肥箱</a>は外気温に応じて腐敗が加速します。
-<a href=\"handbooksearch://ワードローブ\">ワードローブ</a>
-
-散乱物：
-<a href=\"handbooksearch://料理の散乱物\">料理の散乱物</a>：右クリックで種類が変わります！
-<a href=\"handbooksearch://狩猟採集の散乱物\">狩猟採集の散乱物</a>：右クリックで種類が変わります！ (<a href=\"handbooksearch://キッチンの散乱物\">キッチンの散乱物</a>
-<a href=\"handbooksearch://風呂場の散乱物\">風呂場の散乱物</a>
-
-キッチン：
-L字型のキッチンをお探しの方のために、すべてのキャビネットバリエーションにインナータイプとコーナータイプが追加されました！
-
-<a href=\"handbooksearch://キャビネット左\">キャビネット左</a>：収納スロットがあります。
-<a href=\"handbooksearch://キャビネット右\">キャビネット右</a>：収納スロットがあります。
-<a href=\"handbooksearch://キャビネット左上\">キャビネット左上</a>：収納スロットがあります。
-<a href=\"handbooksearch://キャビネット右上\">キャビネット右上</a>：収納スロットがあります。
-<a href=\"handbooksearch://オープンキャビネット\">オープンキャビネット</a>
-
-シンク：
-すべてのシンクに水を溜めることができます。そのためには、水ブロック (クリエイティブ) を配置するか、シンク/水源を配置するブロックにバケツの水を空ける必要があります。次に、水が流れている場所の上にシンクを配置します。正しく行えば、水は溢れなくなり、シンク内に完全に収まるはずです。 シンクの水は無限です！
-<a href=\"handbooksearch://シングル石のシンク\">シングル石のシンク</a>は石のキッチンセットにマッチするようにデザインされています。
-<a href=\"handbooksearch://シングル木のシンク\">シングル木のシンク</a>は木のキッチンセットにマッチするようにデザインされています。
-<a href=\"handbooksearch://ダブル木のシンク\">ダブル木のシンク</a>：シンクの左側には水が溜まります。
-<a href=\"handbooksearch://ダブル石のシンク\">ダブル石のシンク</a>：シンクの左側には水が溜まります。
-
-<a href=\"handbooksearch://石のキャビネット\">石のキャビネットとアイランド</a>：収納スロットがあります。
-<a href=\"handbooksearch://石の引き出し\">石の引き出しとアイランド</a>：収納スロットがあります。
-<a href=\"handbooksearch://石のキャビネット上部\">石のキャビネット上部</a>：収納スロットがあります。
-<a href=\"handbooksearch://石の棚\">石の棚</a>には収納スロットがあります。
-
-<a href=\"handbooksearch://ファンシーキャビネット\">ファンシーキャビネットとアイランド</a>：収納スロットがあります。
-<a href=\"handbooksearch://ファンシーキャビネット上部\">ファンシーキャビネット上部</a>：収納スロットがあります。
-
-キッチンの装飾：
-<a href=\"handbooksearch://陶器の黄色い鍋\">陶器の黄色い鍋</a>
-<a href=\"handbooksearch://水差し\">水差し</a>
-<a href=\"handbooksearch://グラストレー\">グラストレー</a>
-<a href=\"handbooksearch://テーブルセット\">テーブルセット</a>：右クリックで種類が変わります！
-<a href=\"handbooksearch://装飾棚\">装飾棚</a>
-<a href=\"handbooksearch://皿立て\">皿立て</a>
-<a href=\"handbooksearch://鍋とフライパン\">鍋とフライパン</a>
-<a href=\"handbooksearch://マグカップラック\">マグカップラック</a>
-<a href=\"handbooksearch://パンかご\">パンかご</a>
-<a href=\"handbooksearch://ティーセット\">ティーセット</a>
-<a href=\"handbooksearch://スパイスラック\">スパイスラック</a>
-<a href=\"handbooksearch://キッチンの棚\">キッチンの棚</a>
-<a href=\"handbooksearch://ハーブラック\">ハーブラック</a>
-
-ランプ：
-すべてのランプは機能します！ 燭台には、他の金属製と同様に、古びたバージョンも追加されました。
-<a href=\"handbooksearch://金属のランプ\">金属のランプ</a>：右クリックで種類が変わります！
-<a href=\"handbooksearch://金属の燭台\">金属の燭台</a> 
-<a href=\"handbooksearch://木の燭台\">木の燭台</a> 
-<a href=\"handbooksearch://ゴシックランプ\">ゴシックランプ</a> 
-<a href=\"handbooksearch://背の高い燭台\">背の高い燭台</a> 
-<a href=\"handbooksearch://卓上燭台\">卓上燭台</a> 
-
-イス：
-<a href=\"handbooksearch://コテージコアスツール\">コテージコアスツール</a>
-<a href=\"handbooksearch://コテージコアチェア\">コテージコアチェア</a>
-<a href=\"handbooksearch://ファブリックチェア\">ファブリックチェア</a>
-<a href=\"handbooksearch://スツール\">スツール</a>
-<a href=\"handbooksearch://ソファー\">ソファー</a> 
-<a href=\"handbooksearch://ビクトリア朝風のラウンジチェア\">ビクトリア朝風のラウンジチェア</a>
-<a href=\"handbooksearch://ゴシックロマンスシート\">ゴシックロマンスシート</a>
-<a href=\"handbooksearch://ファンシーゴシックチェア\">ファンシーゴシックチェア</a>
-<a href=\"handbooksearch://ゴシックフットレスト\">ゴシックフットレスト</a>
-
-
-庭の装飾：
-<a href=\"handbooksearch://庭の看板\">庭の看板</a>
-<a href=\"handbooksearch://ハチの看板\">ハチの看板</a>
-<a href=\"handbooksearch://鉢植えベンチ\">鉢植えベンチ</a>には種子用の収納スロットがあります。
-<a href=\"handbooksearch://種子保管庫\">種子保管庫</a>には種子用の収納スロットがあります。
-<a href=\"handbooksearch://テラコッタ\">テラコッタの植木鉢</a>は機能します。
-<a href=\"handbooksearch://青い植木鉢\">青い植木鉢</a>は機能します。
-<a href=\"handbooksearch://紫と金色の植木鉢\">紫と金色の植木鉢</a>は機能します。
-
-
-カーテン：
-<a href=\"handbooksearch://カーテン\">カーテン</a>：右クリックで上部（ロッドを含む）、中央、または下部を切り替えられます。現在は無地タイプとファンシータイプがあります。色は、ブラック、ブルー、ブラウン、グレー、グリーン、オレンジ、ピンク、プレーン、パープル、レッド、ホワイト、およびイエローがあります。
-
-郵便箱:
-<a href=\"handbooksearch://郵便箱\">郵便箱</a>はただの飾りです。
-
-ランダムなもの：
-<a href=\"handbooksearch://バターチャーン\">バターチャーン</a>
-<a href=\"handbooksearch://木の棚\">木の棚</a>：右クリックで種類が変わります！
-<a href=\"handbooksearch://魔法のアイテム\">魔法のアイテム</a>
-<a href=\"handbooksearch://地図製作者の地図\">地図製作者の地図</a>
-<a href=\"handbooksearch://真鍮の鏡\">真鍮の鏡</a>
-<a href=\"handbooksearch://真鍮のロウソク棚\">真鍮のロウソク棚</a>
-<a href=\"handbooksearch://キノコのクローシュ\">キノコのクローシュ</a>
-<a href=\"handbooksearch://手紙の山\">手紙の山</a>
-<a href=\"handbooksearch://墓碑\">墓碑</a>：右クリックで種類が変わります！
-
-
-タイルブロック：
-<a href=\"handbooksearch://ベージュのタイル\">ベージュのタイル</a>
-<a href=\"handbooksearch://グレーのタイル\">グレーのタイル</a>
-<a href=\"handbooksearch://アンスロタイル\">アンスロタイル</a>
-<a href=\"handbooksearch://紫色のタイル\">古びた紫色のタイル</a>
-<a href=\"handbooksearch://古いピンク色のタイル\">古いピンク色のタイル</a>
-<a href=\"handbooksearch://金色正方形のタイル\">金色正方形のタイル</a>
-<a href=\"handbooksearch://金色流星のタイル\">金色流星のタイル</a>
-
-
-絵画：高級品商人、家具商人、工芸商人から購入できます！
-<a href=\"handbooksearch://穀物畑\">穀物畑</a>
-<a href=\"handbooksearch://丘の上の家\">丘の上の家</a>
-<a href=\"handbooksearch://孤独な墓\">孤独な墓</a>
-<a href=\"handbooksearch://白い花\">白い花</a>
-
-
-壁紙：高級品商人、家具商人、工芸商人から購入できます！
-<a href=\"handbooksearch://魚の壁紙\">魚の壁紙</a>
-<a href=\"handbooksearch://真夜中の壁紙\">真夜中の壁紙</a>
-<a href=\"handbooksearch://グリーンパネルの壁紙\">グリーンパネルの壁紙</a>
-<a href=\"handbooksearch://キノコの壁紙\">キノコの壁紙</a>
-<a href=\"handbooksearch://カブトムシの壁紙\">カブトムシの壁紙</a>
-<a href=\"handbooksearch://ダークフローラルの壁紙\">ダークフローラルの壁紙</a>
-<a href=\"handbooksearch://コウモリの壁紙\">コウモリの壁紙</a>
-
-
-",
-
-  // クリエイティブモードの切り替えバリエーション //
 
   "blockhelp-creative-switch": "右クリックしてください！",
 
@@ -760,7 +566,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
 
   "block-butterchurn-*": "バターチャーン",
 
-// 木のシンクのバリエーション //
 
   "block-doublewoodsink-aged-bismuth-*": "ダブル木のシンク（古びたビスマス）",
   "block-doublewoodsink-acacia-bismuth-*": "ダブル木のシンク（アカシアビスマス）",
@@ -1456,7 +1261,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-doublewoodsink-redcedar-tinbronze-*": "ダブル木のシンク（ベイスギスズ青銅）",
  "block-doublewoodsink-satinash-tinbronze-*": "ダブル木のシンク（サテンアッシュスズ青銅）",
 
-// 石のシンクのバリエーション //
 
   "block-doublestonesink-andesite-bismuth-*": "ダブル石のシンク（安山岩ビスマス）",
   "block-doublestonesink-basalt-bismuth-*": "ダブル石のシンク（玄武岩ビスマス）",
@@ -1680,8 +1484,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-doublestonesink-suevite-tinbronze-*": "ダブル石のシンク（スエバイトスズ青銅）",
 
 
-// 木の棚のバリエーション //
-
   "block-woodenshelf-aged-1-*": "木の棚（古びた）",
   "block-woodenshelf-aged-2-*": "木の棚（古びた）",
   "block-woodenshelf-acacia-1-*": "木の棚（アカシア）",
@@ -1781,8 +1583,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-woodenshelf-satinash-2-*": "木の棚（サテンアッシュ）",
 
 
-// ワードローブのバリエーション //
-
   "block-wardrobe-aged-*": "ワードローブ（古びた）",
   "block-wardrobe-acacia-*": "ワードローブ（アカシア）",
   "block-wardrobe-baldcypress-*": "ワードローブ（ヌマスギ）",
@@ -1834,8 +1634,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-wardrobe-redcedar-*": "ワードローブ（ベイスギ）",
  "block-wardrobe-satinash-*": "ワードローブ（サテンアッシュ）",
 
-
-// 装飾棚のバリエーション //
 
 
   "block-decoshelf-aged-*": "装飾棚（古びた）",
@@ -1889,7 +1687,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-decoshelf-redcedar-*": "装飾棚（ベイスギ）",
  "block-decoshelf-satinash-*": "装飾棚（サテンアッシュ）",
 
-// スパイスラックのバリエーション //
 
   "block-spicerack-aged-*": "スパイスラック（古びた）",
   "block-spicerack-acacia-*": "スパイスラック（アカシア）",
@@ -1942,8 +1739,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-spicerack-redcedar-*": "スパイスラック（ベイスギ）",
  "block-spicerack-satinash-*": "スパイスラック（サテンアッシュ）",
 
-
-// サイドテーブルのバリエーション //
 
   "block-sidetable-aged-1-*": "サイドテーブル（古びた）",
   "block-sidetable-aged-2-*": "サイドテーブル（古びた）",
@@ -2090,7 +1885,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-sidetable-satinash-2-*": "サイドテーブル（サテンアッシュ）",
  "block-sidetable-satinash-3-*": "サイドテーブル（サテンアッシュ）",
 
-// スツールのバリエーション //
 
   "block-stool-aged-*": "スツール（古びた）",
   "block-stool-acacia-*": "スツール（アカシア）",
@@ -2143,7 +1937,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-stool-redcedar-*": "スツール（ベイスギ）",
  "block-stool-satinash-*": "スツール（サテンアッシュ）",
 
-// キッチンの棚のバリエーション //
 
   "block-kitchenshelf-aged-*": "キッチンの棚（古びた）",
   "block-kitchenshelf-acacia-*": "キッチンの棚（アカシア）",
@@ -2196,7 +1989,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-kitchenshelf-redcedar-*": "キッチンの棚（ベイスギ）",
  "block-kitchenshelf-satinash-*": "キッチンの棚（サテンアッシュ）",
 
-// マグカップラックのバリエーション //
   "block-mugrack-aged-*": "マグカップラック（古びた）",
   "block-mugrack-acacia-*": "マグカップラック（アカシア）",
   "block-mugrack-baldcypress-*": "マグカップラック（ヌマスギ）",
@@ -2249,8 +2041,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-mugrack-satinash-*": "マグカップラック（サテンアッシュ）",
 
 
-// ファンシーキャビネットのバリエーション //
-
   "block-cabinetaged-cabinetfancy-*": "ファンシーキャビネット（古びた）",
   "block-cabinetacacia-cabinetfancy-*": "ファンシーキャビネット（アカシア）",
   "block-cabinetbaldcypress-cabinetfancy-*": "ファンシーキャビネット（ヌマスギ）",
@@ -2302,8 +2092,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-cabinetredcedar-cabinetfancy-*": "ファンシーキャビネット（ベイスギ）",
  "block-cabinetsatinash-cabinetfancy-*": "ファンシーキャビネット（サテンアッシュ）",
 
-
-// コーヒーテーブルのバリエーション //
 
   "block-coffeetable-aged-1-*": "コーヒーテーブル（古びた）",
   "block-coffeetable-aged-2-*": "コーヒーテーブル（古びた）",
@@ -2513,15 +2301,12 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-coffeetable-satinash-4-*": "コーヒーテーブル（サテンアッシュ）",
 
 
-// テーブルセットのバリエーション //
-
   "block-tablesetting-1-*": "テーブルセット",
   "block-tablesetting-2-*": "テーブルセット",
   "block-tablesetting-3-*": "テーブルセット",
   "block-tablesetting-4-*": "テーブルセット",
   "block-tablesetting-5-*": "テーブルセット",
 
-// 木のテーブルのバリエーション //
 
   "block-woodtable-aged-*": "木のテーブル（古びた）",
   "block-woodtable-acacia-*": "木のテーブル（アカシア）",
@@ -2574,7 +2359,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-woodtable-redcedar-*": "木のテーブル（ベイスギ）",
  "block-woodtable-satinash-*": "木のテーブル（サテンアッシュ）",
 
-// カーテンのバリエーション //
 
   "block-curtain-black-up-*": "ブラックカーテン",
   "block-curtain-black-middle-*": "ブラックカーテン",
@@ -2601,7 +2385,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-curtain-yellow-up-*": "イエローカーテン",
   "block-curtain-yellow-middle-*": "イエローカーテン",
 
-// ファンシーカーテンのバリエーション //
 
   "block-fancycurtain-black-up-*": "ブラックファンシーカーテン",
   "block-fancycurtain-black-middle-*": "ブラックファンシーカーテン",
@@ -2640,7 +2423,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-fancycurtain-yellow-middle-*": "イエローファンシーカーテン",
   "block-fancycurtain-yellow-down-*": "イエローファンシーカーテン",
 
-// ソファーのバリエーション //
 
   "block-sofa-blue-*": "ブルーソファー",
   "block-sofa-green-*": "グリーンソファー",
@@ -2687,8 +2469,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-gothictable-*": "ゴシックテーブル",
   "block-pileofletters-*": "手紙の山",
 
-
-// レッドファンシーゴシックチェアのバリエーション // 
 
   "block-fancygothicchairred-aged-*": "レッドファンシーゴシックチェア（古びた）",
   "block-fancygothicchairred-acacia-*": "レッドファンシーゴシックチェア（アカシア）",
@@ -2742,7 +2522,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-fancygothicchairred-redcedar-*": "レッドファンシーゴシックチェア（ベイスギ）",
  "block-fancygothicchairred-satinash-*": "レッドファンシーゴシックチェア（サテンアッシュ）",
 
-// インナーキャビネットのバリエーション //
 
   "block-innercabinet-aged-*": "インナーキャビネット（古びた）",
   "block-innercabinet-acacia-*": "インナーキャビネット（アカシア）",
@@ -2795,7 +2574,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-innercabinet-redcedar-*": "インナーキャビネット（ベイスギ）",
  "block-innercabinet-satinash-*": "インナーキャビネット（サテンアッシュ）",
 
-// インナーキャビネット上部のバリエーション //
 
   "block-upperinnercabinet-aged-*": "インナーキャビネット上部（古びた）",
   "block-upperinnercabinet-acacia-*": "インナーキャビネット上部（アカシア）",
@@ -2848,7 +2626,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-upperinnercabinet-redcedar-*": "インナーキャビネット上部（ベイスギ）",
  "block-upperinnercabinet-satinash-*": "インナーキャビネット上部（サテンアッシュ）",
 
-// ファンシーインナーキャビネットのバリエーション // 
 
   "block-fancyinnercabinet-aged-*": "ファンシーインナーキャビネット（古びた）",
   "block-fancyinnercabinet-acacia-*": "ファンシーインナーキャビネット（アカシア）",
@@ -2901,7 +2678,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-fancyinnercabinet-redcedar-*": "ファンシーインナーキャビネット（ベイスギ）",
  "block-fancyinnercabinet-satinash-*": "ファンシーインナーキャビネット（サテンアッシュ）",
 
-// ファンシーキャビネット上部コーナーのバリエーション //
 
   "block-fancyuppercornercabinet-aged-*": "ファンシーキャビネット上部コーナー（古びた）",
   "block-fancyuppercornercabinet-acacia-*": "ファンシーキャビネット上部コーナー（アカシア）",
@@ -2954,7 +2730,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
  "block-fancyuppercornercabinet-redcedar-*": "ファンシーキャビネット上部コーナー（ベイスギ）",
  "block-fancyuppercornercabinet-satinash-*": "ファンシーキャビネット上部コーナー（サテンアッシュ）",
 
-// 石のインナーキャビネットのバリエーション //
 
   "block-stoneinnercabinet-andesite-*": "石のインナーキャビネット（安山岩）",
   "block-stoneinnercabinet-basalt-*": "石のインナーキャビネット（玄武岩）",
@@ -2973,7 +2748,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-stoneinnercabinet-slate-*": "石のインナーキャビネット（粘板岩）",
   "block-stoneinnercabinet-suevite-*": "石のインナーキャビネット（スエバイト）",
 
-// 石のキャビネット上部コーナーのバリエーション //
 
   "block-stonecabinetuppercorner-andesite-*": "石のキャビネット上部コーナー（安山岩）",
   "block-stonecabinetuppercorner-basalt-*": "石のキャビネット上部コーナー（玄武岩）",
@@ -3001,14 +2775,12 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-tableovenwglass-*": "テーブルコンロ（ガラス付き）",
   "block-tableovenwglassfancy-*": "ファンシーテーブルコンロ（ガラス付き）",
 
-// 墓碑 //
 
   "block-grave-1-*": "墓碑",
   "block-grave-2-*": "墓碑",
 
   "block-purplebed-*": "紫色のベッド",
 
-//  燭台のバリエーション //
 
   "block-tallcandelabra-bismuth-*": "背の高い燭台（ビスマス）",
   "block-tallcandelabra-bismuthbronze-*": "背の高い燭台（ビスマス青銅）",
@@ -3040,7 +2812,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-tablecandelabra-tin-*": "卓上燭台（スズ）",
   "block-tablecandelabra-tinbronze-*": "卓上燭台（スズ青銅）",
 
-// 散乱物のバリエーション //
 
   "block-cookingclutter-1-*": "料理の散乱物",
   "block-cookingclutter-2-*": "料理の散乱物",
@@ -3063,7 +2834,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-mailboxbrass-*": "真鍮の郵便箱",
   "block-primitivemailbox-*": "素朴な郵便箱",
 
-// ランプのバリエーション //
 
   "block-metalglasslamp-bismuth-*": "ガラスランプ（ビスマス）",
   "block-metalglasslamp-bismuthbronze-*": "ガラスランプ（ビスマス青銅）",
@@ -3084,7 +2854,7 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-linenstorage-*": "亜麻布の貯蔵容器",
   "block-buttonstorage-*": "ボタンの貯蔵容器",
 
-  "block-metalsconce-bismuth-*": 燭台（ビスマス）",
+  "block-metalsconce-bismuth-*": "燭台（ビスマス）",
   "block-metalsconce-bismuthbronze-*": "燭台（ビスマス青銅）",
   "block-metalsconce-blackbronze-*": "燭台（黒青銅）",
   "block-metalsconce-brass-*": "燭台（真鍮）",
@@ -3098,7 +2868,6 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-metalsconce-steel-*": "燭台（鋼鉄）",
   "block-metalsconce-tin-*": "燭台（スズ）",
   "block-metalsconce-tinbronze-*": "燭台（スズ青銅）",
-
   "block-woodroundsconce-aged-*": "丸型燭台（古びた）",
   "block-woodroundsconce-acacia-*": "丸型燭台（アカシア）",
   "block-woodroundsconce-baldcypress-*": "丸型燭台（ヌマスギ）",
@@ -3198,7 +2967,7 @@ L字型のキッチンをお探しの方のために、すべてのキャビネ�
   "block-cottagecorestoolwback-pine-*": "コテージコアスチェア（マツ）",
   "block-cottagecorestoolwback-purpleheart-*": "コテージコアスチェア（パープルハート）",
   "block-cottagecorestoolwback-redwood-*": "コテージコアスチェア（レッドウッド）",
-  "block-cottagecorestoolwback-walnut-*": "コテージコアスチェア（クルミ）",
+  "block-cottagecorestoolwback-walnut-*": "コテージコアスチェア（クルミ）"
 
 
 }

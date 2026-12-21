@@ -2,9 +2,19 @@
     "code": "pottingbench",
     "entityClass": "GenericContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "Container"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "Container"},
+        {
+			"name": "Multiblock",
+			"propertiesByType": {
+				"*-north": { "sizex": 2, "sizey": 2, "sizez": 1, "cposition": { "x": 1, "y": 0, "z": 0 } },
+				"*-east": { "sizex": 1, "sizey": 2, "sizez": 2, "cposition": { "x": 0, "y": 0, "z": 1 } },
+				"*-south": { "sizex": 2, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-west": { "sizex": 1, "sizey": 2, "sizez": 2, "cposition": { "x": 0, "y": 0, "z": 0 } }
+			}
+		}
+    ],
     "variantgroups": [{ "code": "side", "loadFromProperties": "abstract/horizontalorientation" }],
-	attributes: {
+	"attributes": {
 		"inventoryClassName": "Cabinet",
 		"quantitySlots": "12",
 		"dialogTitleLangCode": "Cabinet Storage"
@@ -29,8 +39,8 @@
     "drawtype": "json",
     "resistance": 3.5,
     "guiTransform": {
-		rotation: { x: -31, y: 154, z: -2 },
-		scale: 0.9
+		"rotation": { "x": -31, "y": 154, "z": -2 },
+		"scale": 0.9
 	},
     "sounds": {
         "place": "game:block/planks",

@@ -10,7 +10,7 @@
 	},
 	"textures": {
 		"cheddarjack": "game:block/food/dairy/cheddarjack",
-		"blackmushroom": "game:block/plant/mushroom/blackmushroom/blackmushroom",
+		"blackmushroom": "game:block/plant/mushroom/blackmushroom",
 		"pores": "game:block/plant/mushroom/pores",
 		"bottom": "game:block/wood/cupboard/normal/bottom",
 		"egg": "game:block/wood/henbox/egg",

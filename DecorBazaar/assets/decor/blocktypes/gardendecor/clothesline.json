@@ -1,7 +1,17 @@
 {
     "code": "clothesline",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }],
+    "behaviors": [{ "name": "HorizontalOrientable" },
+        {
+			"name": "Multiblock",
+			"propertiesByType": {
+				"*-north": { "sizex": 2, "sizey": 2, "sizez": 1, "cposition": { "x": 1, "y": 0, "z": 0 } },
+				"*-east": { "sizex": 1, "sizey": 2, "sizez": 2, "cposition": { "x": 0, "y": 0, "z": 1 } },
+				"*-south": { "sizex": 2, "sizey": 2, "sizez": 1, "cposition": { "x": 0, "y": 0, "z": 0 } },
+				"*-west": { "sizex": 1, "sizey": 2, "sizez": 2, "cposition": { "x": 0, "y": 0, "z": 0 } }
+			}
+		}
+    ],
     "variantgroups": [{ "code": "side", "loadFromProperties": "abstract/horizontalorientation" }],
     "shape": {
         "base": "block/gardendecor/clothesline",
@@ -27,22 +37,22 @@
         "walk": "game:walk/stone"
     },
     "collisionBox": { 
-			x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1, z2: 0.5625,
-			rotateYByType: {
+			"x1": 0, "y1": 0, "z1": 0.375, "x2": 1, "y2": 1, "z2": 0.5625,
+			"rotateYByType": {
 			"*-east": 270,
 			"*-west": 90,
 			"*-south": 180
 			}
 },
     "selectionBox": { 
-			x1: 0, y1: 0, z1: 0.375, x2: 1, y2: 1, z2: 0.5625,
-			rotateYByType: {
+			"x1": 0, "y1": 0, "z1": 0.375, "x2": 1, "y2": 1, "z2": 0.5625,
+			"rotateYByType": {
 			"*-east": 270,
 			"*-west": 90,
 			"*-south": 180
 			}
 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 144, z: 0 }
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 144, "z": 0 }
 	}
 }

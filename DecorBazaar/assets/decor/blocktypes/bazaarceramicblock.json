@@ -9,8 +9,8 @@
 	"textures": {
 		"all": { 
 			"base": "block/bazaar/ceramic/{type}texture",
-		"alternates": [{"base": "block/bazaar/ceramic/{type}texture" } ],
-		},
+		"alternates": [{"base": "block/bazaar/ceramic/{type}texture" } ]
+		}
 	},
 	"resistance": 3.5,
 	"sounds": {

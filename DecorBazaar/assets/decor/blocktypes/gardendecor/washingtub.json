@@ -22,18 +22,18 @@
     },
     "drawtype": "json",
 	"textures": {
-		"normal1": { base: "game:block/metal/corroded/normal1" },
-		"waterportion": { base: "game:block/liquid/waterportion" },
-		"oak1": { base: "game:block/wood/planks/oak1" }
+		"normal1": { "base": "game:block/metal/corroded/normal1" },
+		"waterportion": { "base": "game:block/liquid/waterportion" },
+		"oak1": { "base": "game:block/wood/planks/oak1" }
 	},
     "resistance": 3.5,
 
-    "selectionBox": { x1: 0.0625, y1: 0, z1: 0.0625, x2: 0.9375, y2: 0.3125, z2: 0.9375 },
+    "selectionBox": { "x1": 0.0625, "y1": 0, "z1": 0.0625, "x2": 0.9375, "y2": 0.3125, "z2": 0.9375 },
     "sounds": {
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	guiTransform: {
-		rotation: { x: -22.6, y: 144, z: 0 }
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 144, "z": 0 }
 	}
 }

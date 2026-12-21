@@ -2,35 +2,35 @@
     "code": "breadbox",
     "entityClass": "GenericTypedContainer",
     "creativeinventory": { "general": ["*-north"], "decorative": ["*-north"], "decorbazaar": ["*-north"] },
-    "behaviors": [{ "name": "HorizontalOrientable" }, {name: "Container"}],
+    "behaviors": [{ "name": "HorizontalOrientable" }, {"name": "Container"}],
     "variantgroups": [{ "code": "side", "loadFromProperties": "abstract/horizontalorientation" }],
-	attributes: {
-		inventoryClassName: "chest",
-		dialogTitleLangCode: "Bread Box",
-		defaultType: "normal",
-		types: ["normal"],
+	"attributes": {
+		"inventoryClassName": "chest",
+		"dialogTitleLangCode": "Bread Box",
+		"defaultType": "normal",
+		"types": ["normal"],
 		"quantitySlots": 12,
-		drop: {
+		"drop": {
 			"normal": true
 		},
-		quantitySlots: {
+		"quantitySlots": {
 			"normal": 12
 		},
-		dialogTitleLangCode: {
+		"dialogTitleLangCode": {
 			"normal": "vesselcontents"
 		},
-		storageType: {
+		"storageType": {
 			"normal": 32
 		},
-		retrieveOnly: {
+		"retrieveOnly": {
 			"normal": false
 		},
-		spoilSpeedMulByFoodCat: {
+		"spoilSpeedMulByFoodCat": {
 			"normal": {
 				"grain": 0.5,
 				"vegetable": 0.75
 			}
-		},
+		}
 },
     "shape": {
         "base": "block/kitchendecor/breadbox",
@@ -60,8 +60,8 @@
         "place": "game:block/planks",
         "walk": "game:walk/stone"
     },
-	selectionBox: { x1: 0.0625, y1: 0, z1: 0.125, x2: 0.9375, y2: 0.6875, z2: 0.875 },
-	guiTransform: {
-		rotation: { x: -22.6, y: 148, z: 0 }
+	"selectionBox": { "x1": 0.0625, "y1": 0, "z1": 0.125, "x2": 0.9375, "y2": 0.6875, "z2": 0.875 },
+	"guiTransform": {
+		"rotation": { "x": -22.6, "y": 148, "z": 0 }
 	}
 }

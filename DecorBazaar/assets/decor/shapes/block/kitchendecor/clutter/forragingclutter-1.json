@@ -15,7 +15,7 @@
 		"s3": "game:block/plant/crop/carrot/s2",
 		"item": "game:block/plant/crop/turnip/bulb",
 		"s4": "game:block/plant/crop/turnip/s1",
-		"chanterelle": "game:block/plant/mushroom/chanterelle/chanterelle",
+		"chanterelle": "game:block/plant/mushroom/chanterelle",
 		"pores": "game:block/plant/mushroom/pores",
 		"leather": "game:item/bag/backpack/leather",
 		"straps": "game:item/bag/backpack/straps",
